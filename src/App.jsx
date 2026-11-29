@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <Header />
-      <main className='bg-fundo md:px-[12%]'>
+      <main className='bg-fundo px-[5%] md:px-[12%]'>
         <Destaque/>
         <Produtos />
       </main>
