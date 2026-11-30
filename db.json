@@ -5,7 +5,7 @@
       "nome": "Camiseta Naruto",
       "preco": 59.9,
       "categoria": "Camisetas",
-      "imagem": "",
+      "imagem": "https://images.tcdn.com.br/img/img_prod/577735/camiseta_naruto_classico_infantil_preta_18971437_1_195da60387720e8aa8a335b5f12173a0_20240619120702.jpgq",
       "descricao": "Camiseta amarela de algodão com estampa naruto."
     },
     {
@@ -72,7 +72,6 @@
       "nome": "João",
       "nota": 5,
       "comentario": "some comment"
-      
     },
     {
       "id": 2,
@@ -80,7 +79,13 @@
       "nome": "João",
       "nota": 4,
       "comentario": "Estampa bonita, tamanho um pouco grande."
+    },
+    {
+      "produtoId": 1,
+      "nome": "Arthur",
+      "nota": 5,
+      "comentario": "Baita",
+      "id": 3
     }
   ]
-  
 }

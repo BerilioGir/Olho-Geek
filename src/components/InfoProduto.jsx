@@ -1,37 +1,61 @@
+import { useEffect, useState } from "react";
+import { useParams } from "react-router-dom";
+import { API_URL } from "../api";
+import { ComentarioProduto } from "./ComentarioProduto";
+import { ListaAvaliacoes } from "./ListaAvaliacoes";
+
 export function InfoProduto() {
+  const { id } = useParams();
+  const [produto, setProduto] = useState(null);
+  const [recarregar, setRecarregar] = useState(0);
+
+  useEffect(() => {
+  fetch(`${API_URL}/produtos/${id}`)
+    .then((r) => {
+      if (!r.ok) throw new Error("Status " + r.status);
+      return r.json();
+    })
+    .then(setProduto)
+    .catch((e) => console.error("Erro ao buscar produto:", e, "id:", id, "API_URL:", API_URL));
+}, [id]);
+
+  if (!produto) return <p className="text-white font-nunito py-10 text-center">Carregando...</p>;
+
   return (
     <div>
       <div className="block md:hidden">
-        <InfoProdutoMobile />
+        <InfoProdutoMobile produto={produto} />
       </div>
 
       <div className="hidden md:block">
-        <InfoProdutoPC />
+        <InfoProdutoPC produto={produto} />
       </div>
     </div>
   )
 }
 
-function InfoProdutoMobile() {
+function InfoProdutoMobile({ produto, recarregar, setRecarregar }) {
   return (
     <div className="flex flex-col gap-12 py-12">
       <div className="flex gap-3">
-        <img src="" alt="Imagem do Produto" className="h-57 aspect-65/76 rounded-[0.3125rem] bg-white" />
-        <DetalhesProdutoMobile />
+        <img src={produto.imagem || null} alt="Imagem do Produto" className="h-57 aspect-65/76 rounded-[0.3125rem] bg-white" />
+        <InfoProdutoMobile produto={produto} recarregar={recarregar} setRecarregar={setRecarregar} />
       </div>
       <EspecificacoesMobile />
+      <ComentarioProduto produto={produto} />
     </div>
   )
 }
 
-function InfoProdutoPC() {
+function InfoProdutoPC({ produto, recarregar, setRecarregar }) {
   return (
     <div className="flex flex-col gap-12 py-20">
       <div className="flex gap-30">
-        <img src="" alt="Imagem do Produto" className="h-175 aspect-6/7 rounded-[0.3125rem] bg-white" />
-        <DetalhesProdutoPC />
+        <img src={produto.imagem || null} alt="Imagem do Produto" className="h-175 aspect-6/7 rounded-[0.3125rem] bg-white" />
+        <InfoProdutoPC produto={produto} recarregar={recarregar} setRecarregar={setRecarregar} />
       </div>
       <EspecificacoesPC />
+      <ComentarioProduto produto={produto} />
     </div>
   )
 }
@@ -81,6 +105,7 @@ function DetalhesProdutoMobile() {
       <button className="bg-white rounded-[0.625rem] text-[0.625rem] font-nunito font-bold w-[90%] mx-auto text-black py-2">
         Adicionar ao Carrinho
       </button>
+      
     </div>
   )
 }
@@ -141,7 +166,7 @@ function EspecificacoesMobile() {
     <div>
       <h2 className="font-nunito font-bold text-xl text-white mb-3">Medidas e Especificações</h2>
       <div className="flex flex-col gap-3">
-        <img src="./medidas.png" alt="" className="h-52 aspect-101/56" />
+        <img src="/medidas.png" alt="Tabela de medidas" className="h-52 aspect-101/56" />
         <div className="flex flex-col gap-1">
           <p className="text-[0.6875rem] font-nunito font-bold text-white"><span className="text-lilas">Percentual de encolhimento pós lavagem: </span>Não encolhe</p>
           <p className="text-[0.6875rem] font-nunito font-bold text-white"><span className="text-lilas">Atenção: </span>As medidas podem variar um pouco, até 3cm pra mais ou pra menos, mas nada que mude o quanto ela vai ficar legal em você!</p>
@@ -155,7 +180,7 @@ function EspecificacoesPC() {
     <div>
       <h2 className="font-nunito font-bold text-4xl text-white mb-5">Medidas e Especificações</h2>
       <div className="flex gap-5">
-        <img src="./medidas.png" alt="" className="w-200" />
+        <img src="/medidas.png" alt="Tabela de medidas" className="w-200" />
         <div className="w-120 flex flex-col gap-12">
           <p className="text-2xl font-nunito font-bold text-white"><span className="text-lilas">Percentual de encolhimento pós lavagem: </span>Não encolhe</p>
           <p className="text-2xl font-nunito font-bold text-white"><span className="text-lilas">Atenção: </span>As medidas podem variar um pouco, até 3cm pra mais ou pra menos, mas nada que mude o quanto ela vai ficar legal em você!</p>
