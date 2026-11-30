@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { API_URL } from "../Api";
 
 export function ComentarioProduto({ produto }) {
@@ -8,6 +8,28 @@ export function ComentarioProduto({ produto }) {
     const [comentario, setComentario] = useState("");
     const [enviando, setEnviando] = useState(false);
     const [mensagem, setMensagem] = useState("");
+
+    const [comentarios, setComentarios] = useState([]);
+    const [carregando, setCarregando] = useState(true);
+    const [erroLista, setErroLista] = useState(false);
+
+    async function carregarComentarios() {
+        try {
+            const resposta = await fetch(`${API_URL}/comments?produtoId=${produto.id}`);
+            if (!resposta.ok) throw new Error();
+            const dados = await resposta.json();
+            setComentarios(dados);
+            setErroLista(false);
+        } catch {
+            setErroLista(true);
+        } finally {
+            setCarregando(false);
+        }
+    }
+
+    useEffect(() => {
+        carregarComentarios();
+    }, [produto.id]);
 
     function fechar() {
         setAberto(false);
@@ -39,6 +61,7 @@ export function ComentarioProduto({ produto }) {
             setNota(5);
             setComentario("");
             setMensagem("Avaliação enviada com sucesso!");
+            await carregarComentarios(); 
         } catch {
             setMensagem("Erro ao enviar. A API está rodando?");
         } finally {
@@ -48,12 +71,44 @@ export function ComentarioProduto({ produto }) {
 
     return (
         <>
-            <button
-                onClick={() => setAberto(true)}
-                className="self-start w-fit font-nunito text-white border-2 border-lilas rounded-[0.5625rem] px-4 py-1 mt-2 text-base cursor-pointer"
-            >
-                Avaliar
-            </button>
+            <section className="flex flex-col gap-4">
+                <div className="flex items-center justify-between">
+                    <h2 className="font-nunito font-bold text-xl md:text-4xl text-white">Avaliações</h2>
+                    <button
+                        onClick={() => setAberto(true)}
+                        className="font-nunito text-white border-2 border-lilas rounded-[0.5625rem] px-4 py-1 text-base cursor-pointer"
+                    >
+                        Avaliar
+                    </button>
+                </div>
+
+                {carregando && <p className="font-nunito text-white">Carregando avaliações...</p>}
+
+                {erroLista && (
+                    <p className="font-nunito text-white">
+                        Não foi possível carregar as avaliações. A API está rodando?
+                    </p>
+                )}
+
+                {!carregando && !erroLista && comentarios.length === 0 && (
+                    <p className="font-nunito text-white">Ainda não há avaliações para este produto.</p>
+                )}
+
+                <ul className="flex flex-col gap-3">
+                    {comentarios.map((c) => (
+                        <li
+                            key={c.id}
+                            className="border-2 border-lilas rounded-[0.5625rem] p-4 font-nunito text-white flex flex-col gap-1"
+                        >
+                            <div className="flex items-center justify-between">
+                                <strong>{c.nome}</strong>
+                                <span>{"★".repeat(c.nota)}{"☆".repeat(5 - c.nota)}</span>
+                            </div>
+                            <p>{c.comentario}</p>
+                        </li>
+                    ))}
+                </ul>
+            </section>
 
             {aberto && (
                 <div

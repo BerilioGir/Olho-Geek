@@ -84,10 +84,10 @@ function IconesHeader({ setMenuAberto }) {
   } else {
     return (
       <div className="flex items-center gap-5 md:gap-10 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10">
-        <button className="text-white flex items-center gap-3 p-2">
-          <FaRegUser size="1.8rem" />
-          <p className="font-nunito hidden md:block">Meu Perfil</p>
-        </button>
+                    <Link to="/carrinho" className="text-white flex items-center gap-3 p-2">
+              <LuShoppingCart size="1.8rem"/>
+              <p className="font-nunito hidden md:block">Carrinho de Compras</p>
+            </Link>
 
         <button className="text-white flex items-center gap-3 p-2">
           <LuShoppingCart size="1.8rem" />
