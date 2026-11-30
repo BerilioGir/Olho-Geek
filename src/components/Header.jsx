@@ -3,6 +3,8 @@ import { LuShoppingCart } from "react-icons/lu";
 import { FaRegUser } from "react-icons/fa";
 import { TiThMenu } from "react-icons/ti";
 import { Link } from "react-router-dom"
+import { contaAtual } from "./TelaLogin";
+import { MdAddBox } from "react-icons/md";
 
 export function Header() {
   const [menuAberto, setMenuAberto] = useState(false);
@@ -10,28 +12,17 @@ export function Header() {
   return (
     <header className="bg-azul-foot flex items-center justify-between px-4 py-4 md:grid md:grid-cols-3">
       <Link to="/" aria-label="Página inicial" className="md:col-start-2 md:justify-self-center">
-        <img src="/logo.png" alt="Olho Geek" className="block w-32 md:w-40"/>
+        <img src="/logo.png" alt="Olho Geek" className="block w-32 md:w-40" />
       </Link>
-  
-        <div className="flex items-center gap-5 md:contents">
-          <div className="flex items-center gap-5 md:gap-10 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10">
-            <button className="text-white flex items-center gap-3 p-2">
-              <FaRegUser size="1.8rem"/>
-              <p className="font-nunito hidden md:block">Meu Perfil</p>
-              <Link to="/inclusao" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Cadastrar produto</Link>
-            </button>
 
-            <button className="text-white flex items-center gap-3 p-2">
-              <LuShoppingCart size="1.8rem"/>
-              <p className="font-nunito hidden md:block">Carrinho de Compras</p>
-            </button>
-          </div>
+      <div className="flex items-center gap-5 md:contents">
+        <IconesHeader />
 
-          <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10">
-            <TiThMenu size="1.8rem"/>
-            <p className="font-nunito hidden md:block">Menu</p>
-          </button>
-        </div>
+        <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10">
+          <TiThMenu size="1.8rem" />
+          <p className="font-nunito hidden md:block">Menu</p>
+        </button>
+      </div>
 
       <nav className="pt-8 hidden md:flex md:col-span-3 md:justify-center">
         <ul className="flex flex-row justify-betwen items-center gap-12.5 ">
@@ -51,7 +42,7 @@ export function Header() {
       {/*menu*/}
       <aside className={`fixed top-0 left-0 z-50 flex h-full w-full flex-col bg-[#1c1b22] transition-transform duration-300 md:w-[345px] ${menuAberto ? "translate-x-0" : "-translate-x-full"}`}>
         <button onClick={() => setMenuAberto(false)} className="text-white flex items-center gap-3 px-6 py-5">
-          <TiThMenu size="1.8rem"/>
+          <TiThMenu size="1.8rem" />
           <p className="font-nunito text-sm">Menu</p>
         </button>
 
@@ -78,4 +69,31 @@ export function Header() {
       </aside>
     </header>
   );
+}
+
+function IconesHeader({ setMenuAberto }) {
+  const conta = contaAtual();
+
+  if (conta == "admin") {
+    return (
+      <Link to="/inclusao" onClick={() => setMenuAberto(false)} className="flex items-center gap-5 md:gap-3 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10 font-nunito text-white text-lg">
+        <MdAddBox size="1.8rem"/>
+        <p className="font-nunito hidden md:block">Cadastrar Produto</p>
+      </Link>
+    )
+  } else {
+    return (
+      <div className="flex items-center gap-5 md:gap-10 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10">
+        <button className="text-white flex items-center gap-3 p-2">
+          <FaRegUser size="1.8rem" />
+          <p className="font-nunito hidden md:block">Meu Perfil</p>
+        </button>
+
+        <button className="text-white flex items-center gap-3 p-2">
+          <LuShoppingCart size="1.8rem" />
+          <p className="font-nunito hidden md:block">Carrinho de Compras</p>
+        </button>
+      </div>
+    )
+  }
 }
