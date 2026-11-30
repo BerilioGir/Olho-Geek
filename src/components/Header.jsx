@@ -18,6 +18,7 @@ export function Header() {
             <button className="text-white flex items-center gap-3 p-2">
               <FaRegUser size="1.8rem"/>
               <p className="font-nunito hidden md:block">Meu Perfil</p>
+              <Link to="/inclusao" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Cadastrar produto</Link>
             </button>
 
             <button className="text-white flex items-center gap-3 p-2">
