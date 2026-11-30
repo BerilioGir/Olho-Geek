@@ -11,6 +11,7 @@ import Acessorios from './Acessorios.jsx'
 import Posters from './Posters.jsx'
 import Personalizados from './Personalizados.jsx'
 import Produto from './Produto.jsx'
+import Login from './Login.jsx'
 
 
 const router = createBrowserRouter([
@@ -22,6 +23,7 @@ const router = createBrowserRouter([
   { path: "/personalizados", element: <Personalizados /> },
   { path: "/produto", element: <Produto />},
   { path: "/inclusao", element: <Inclusao /> },
+  { path: "/login", element: <Login />},
 ]);
 
 createRoot(document.getElementById('root')).render(
