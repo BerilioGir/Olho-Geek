@@ -94,6 +94,20 @@
       "nota": 5,
       "comentario": "Baita",
       "id": 3
+    },
+    {
+      "produtoId": 1,
+      "nome": "Bernardo",
+      "nota": 5,
+      "comentario": "Tri boa",
+      "id": 4
+    },
+    {
+      "produtoId": 1,
+      "nome": "Arthur 2",
+      "nota": 3,
+      "comentario": "Pequena demais",
+      "id": 5
     }
   ]
 }

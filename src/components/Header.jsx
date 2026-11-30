@@ -21,10 +21,10 @@ export function Header() {
               <Link to="/inclusao" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Cadastrar produto</Link>
             </button>
 
-            <button className="text-white flex items-center gap-3 p-2">
+            <Link to="/carrinho" className="text-white flex items-center gap-3 p-2">
               <LuShoppingCart size="1.8rem"/>
               <p className="font-nunito hidden md:block">Carrinho de Compras</p>
-            </button>
+            </Link>
           </div>
 
           <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10">
