@@ -58,7 +58,8 @@ export function Header() {
         <nav className="flex-1 px-6">
           <ul className="flex flex-col gap-6">
             {/*esses 3 só aparecem no mobile*/}
-            <Link to="/roupas" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Roupas</Link>
+            <Link to="/camisetas" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Camisetas</Link>
+            <Link to="/moletons" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Moletons</Link>
             <Link to="/acessorios" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Acessórios</Link>
             <Link to="/personalizados" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Itens personalizados</Link>
 

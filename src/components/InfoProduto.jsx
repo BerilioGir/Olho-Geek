@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-import { API_URL } from "../api";
+import { API_URL } from "../Api";
 import { ComentarioProduto } from "./ComentarioProduto";
 
 export function InfoProduto() {
