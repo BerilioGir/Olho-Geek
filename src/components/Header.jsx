@@ -53,7 +53,7 @@ export function Header() {
             <Link to="/moletons" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Moletons</Link>
             <Link to="/acessorios" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Acessórios</Link>
             <Link to="/personalizados" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg md:hidden">Itens personalizados</Link>
-
+            <Link to="pesquisa" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Pesquisar Produto</Link>
             <Link to="/perfil" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Seu Perfil</Link>
             <Link to="/carrinho" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Carrinho de compras</Link>
             <Link to="/pedidos" onClick={() => setMenuAberto(false)} className="font-nunito text-white text-lg">Meus Pedidos</Link>
