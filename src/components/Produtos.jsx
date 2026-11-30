@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { CardProduto } from "./CardProduto";
-import { API_URL } from "../api";
+import { API_URL } from "../Api";
 
 export function Produtos() {
     const [produtos, setProdutos] = useState([]);

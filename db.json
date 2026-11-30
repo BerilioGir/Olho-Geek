@@ -63,6 +63,14 @@
       "categoria": "Personalizados",
       "imagem": "",
       "descricao": "Camiseta com a arte que você escolher."
+    },
+    {
+      "nome": "Caneca Rimdalg",
+      "preco": 59.9,
+      "categoria": "Personalizados",
+      "descricao": "Caneca com a imagem do personagem Rimdalg",
+      "imagem": "",
+      "id": 9
     }
   ],
   "comments": [
