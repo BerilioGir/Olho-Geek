@@ -28,7 +28,7 @@ const router = createBrowserRouter([
   { path: "/inclusao", element: <Inclusao /> },
   { path: "/login", element: <Login />},
   { path: "/desejos", element: <Desejos />},
-  { path: "/pesquisa", element: <Pesquisa />}
+  { path: "/pesquisa", element: <Pesquisa />},
   {path: "/carrinho", element: <Carrinho />},
 ]);
 
