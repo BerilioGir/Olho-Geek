@@ -14,6 +14,8 @@ import Produto from './Produto.jsx'
 import Desejos from './Desejos.jsx'
 import Login from './Login.jsx'
 import Pesquisa from './Pesquisa.jsx'
+import Carrinho from './Carrinho.jsx'
+
 
 const router = createBrowserRouter([
   { path: "/", element: <App /> },
@@ -27,6 +29,7 @@ const router = createBrowserRouter([
   { path: "/login", element: <Login />},
   { path: "/desejos", element: <Desejos />},
   { path: "/pesquisa", element: <Pesquisa />}
+  {path: "/carrinho", element: <Carrinho />},
 ]);
 
 createRoot(document.getElementById('root')).render(
