@@ -2,7 +2,7 @@ export function Footer() {
     return (
         <footer className="bg-azul-foot px-10 py-12 flex flex-col gap-12">
             <div className="flex justify-between items-center">
-                <img src="./logo.png" alt="" className="h-12.25 w-25"/> 
+                <img src="/logo.png" alt="Olho Geek" className="h-12.25 w-25"/> 
                 <nav>
                     <ul className="md:flex md:gap-10 md:items-center grid grid-cols-2 gap-3 ml-5">
                         <li className="text-white font-nunito font-bold">Fale Conosco</li>
