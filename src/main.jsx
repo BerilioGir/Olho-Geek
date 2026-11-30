@@ -11,6 +11,7 @@ import Acessorios from './Acessorios.jsx'
 import Posters from './Posters.jsx'
 import Personalizados from './Personalizados.jsx'
 import Produto from './Produto.jsx'
+import Desejos from './Desejos.jsx'
 import Login from './Login.jsx'
 
 
@@ -21,9 +22,10 @@ const router = createBrowserRouter([
   { path: "/acessorios", element: <Acessorios /> },
   { path: "/posters", element: <Posters /> },
   { path: "/personalizados", element: <Personalizados /> },
-  { path: "/produto", element: <Produto />},
+  { path: "/produto/:id", element: <Produto />},
   { path: "/inclusao", element: <Inclusao /> },
   { path: "/login", element: <Login />},
+  { path: "/desejos", element: <Desejos />},
 ]);
 
 createRoot(document.getElementById('root')).render(

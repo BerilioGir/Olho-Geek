@@ -12,7 +12,7 @@ export function CardProduto({ produto }) {
 
                 <div className="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 transition duration-300 group-focus-within:opacity-100 group-focus-within:pointer-events-auto md:group-hover:opacity-100 md:group-hover:pointer-events-auto">
                     <div className="flex items-center gap-2">
-                        <Link to="/produto" className="rounded-lg bg-green-600 px-4 py-3 transition hover:bg-green-800 cursor-pointer text-sm font-bold text-white font-nunito">Visualizar produto</Link>
+                        <Link to={`/produto/${produto.id}`} className="rounded-lg bg-green-600 px-4 py-3 transition hover:bg-green-800 cursor-pointer text-sm font-bold text-white font-nunito">Visualizar produto</Link>
                         {/* Alterar Funcionamento quando aplicar React*/}
                         <button type="button" className="flex h-11 w-11 items-center justify-center rounded-lg bg-white text-black transition hover:bg-red-500 hover:text-white cursor-pointer">
                             <CiHeart size={28} />

@@ -87,6 +87,13 @@
       "nome": "João",
       "nota": 4,
       "comentario": "Estampa bonita, tamanho um pouco grande."
+    },
+    {
+      "produtoId": 1,
+      "nome": "Arthur",
+      "nota": 5,
+      "comentario": "Baita",
+      "id": 3
     }
   ]
 }

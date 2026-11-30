@@ -1,18 +1,35 @@
+import { useEffect, useState } from "react";
+import { useParams } from "react-router-dom";
+import { API_URL } from "../api";
+import { ComentarioProduto } from "./ComentarioProduto";
+
 export function InfoProduto() {
+  const { id } = useParams();
+  const [produto, setProduto] = useState(null);
+
+  useEffect(() => {
+    fetch(`${API_URL}/produtos/${id}`)
+      .then((r) => r.json())
+      .then(setProduto)
+      .catch(() => setProduto(null));
+  }, [id]);
+
+  if (!produto) return <p className="text-white font-nunito py-10 text-center">Carregando...</p>;
+
   return (
     <div>
       <div className="block md:hidden">
-        <InfoProdutoMobile />
+        <InfoProdutoMobile produto={produto} />
       </div>
 
       <div className="hidden md:block">
-        <InfoProdutoPC />
+        <InfoProdutoPC produto={produto} />
       </div>
     </div>
   )
 }
 
-function InfoProdutoMobile() {
+function InfoProdutoMobile({ produto }) {
   return (
     <div className="flex flex-col gap-12 py-12">
       <div className="flex gap-3">
@@ -20,11 +37,12 @@ function InfoProdutoMobile() {
         <DetalhesProdutoMobile />
       </div>
       <EspecificacoesMobile />
+      <ComentarioProduto produto={produto} />
     </div>
   )
 }
 
-function InfoProdutoPC() {
+function InfoProdutoPC({ produto }) {
   return (
     <div className="flex flex-col gap-12 py-20">
       <div className="flex gap-30">
@@ -32,6 +50,7 @@ function InfoProdutoPC() {
         <DetalhesProdutoPC />
       </div>
       <EspecificacoesPC />
+      <ComentarioProduto produto={produto} />
     </div>
   )
 }
@@ -81,6 +100,7 @@ function DetalhesProdutoMobile() {
       <button className="bg-white rounded-[0.625rem] text-[0.625rem] font-nunito font-bold w-[90%] mx-auto text-black py-2">
         Adicionar ao Carrinho
       </button>
+      
     </div>
   )
 }
@@ -141,7 +161,7 @@ function EspecificacoesMobile() {
     <div>
       <h2 className="font-nunito font-bold text-xl text-white mb-3">Medidas e Especificações</h2>
       <div className="flex flex-col gap-3">
-        <img src="./medidas.png" alt="" className="h-52 aspect-101/56" />
+        <img src="/medidas.png" alt="Tabela de medidas" className="h-52 aspect-101/56" />
         <div className="flex flex-col gap-1">
           <p className="text-[0.6875rem] font-nunito font-bold text-white"><span className="text-lilas">Percentual de encolhimento pós lavagem: </span>Não encolhe</p>
           <p className="text-[0.6875rem] font-nunito font-bold text-white"><span className="text-lilas">Atenção: </span>As medidas podem variar um pouco, até 3cm pra mais ou pra menos, mas nada que mude o quanto ela vai ficar legal em você!</p>
@@ -155,7 +175,7 @@ function EspecificacoesPC() {
     <div>
       <h2 className="font-nunito font-bold text-4xl text-white mb-5">Medidas e Especificações</h2>
       <div className="flex gap-5">
-        <img src="./medidas.png" alt="" className="w-200" />
+        <img src="/medidas.png" alt="Tabela de medidas" className="w-200" />
         <div className="w-120 flex flex-col gap-12">
           <p className="text-2xl font-nunito font-bold text-white"><span className="text-lilas">Percentual de encolhimento pós lavagem: </span>Não encolhe</p>
           <p className="text-2xl font-nunito font-bold text-white"><span className="text-lilas">Atenção: </span>As medidas podem variar um pouco, até 3cm pra mais ou pra menos, mas nada que mude o quanto ela vai ficar legal em você!</p>
