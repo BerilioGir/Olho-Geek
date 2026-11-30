@@ -13,7 +13,7 @@ import Personalizados from './Personalizados.jsx'
 import Produto from './Produto.jsx'
 import Desejos from './Desejos.jsx'
 import Login from './Login.jsx'
-
+import Pesquisa from './Pesquisa.jsx'
 
 const router = createBrowserRouter([
   { path: "/", element: <App /> },
@@ -26,6 +26,7 @@ const router = createBrowserRouter([
   { path: "/inclusao", element: <Inclusao /> },
   { path: "/login", element: <Login />},
   { path: "/desejos", element: <Desejos />},
+  { path: "/pesquisa", element: <Pesquisa />}
 ]);
 
 createRoot(document.getElementById('root')).render(
