@@ -4,7 +4,26 @@ import { Footer } from "./components/Footer"
 import { API_URL } from "./Api"
 
 function Inclusao() {
-    const { register, handleSubmit, reset } = useForm()
+    const { register, handleSubmit, reset } = useForm({
+        defaultValues: {
+            cores: [],
+            tamanhos: []
+        }
+    })
+
+    const cores = [
+        { nome: "Vermelho", classe: "bg-red-600" },
+        { nome: "Amarelo", classe: "bg-yellow-400" },
+        { nome: "Roxo", classe: "bg-purple-800" },
+        { nome: "Marrom", classe: "bg-amber-900" },
+        { nome: "Branco", classe: "bg-white" },
+        { nome: "Preto", classe: "bg-black" },
+        { nome: "Cinza", classe: "bg-gray-500" },
+        { nome: "Azul", classe: "bg-blue-600" },
+        { nome: "Verde", classe: "bg-green-600" }
+    ]
+
+    const tamanhos = ["P", "M", "G", "GG", "XGG"]
 
     async function cadastraProduto(data) {
         try {
@@ -15,8 +34,12 @@ function Inclusao() {
                     nome: data.nome,
                     preco: Number(data.preco),
                     categoria: data.categoria,
+                    cores: data.cores,
+                    tamanhos: data.tamanhos,
+                    genero: data.genero,
                     descricao: data.descricao,
                     imagem: data.imagem,
+                    referencia: data.referencia,
                 }),
             })
             if (!resposta.ok) throw new Error("Erro ao incluir o produto")
@@ -59,6 +82,70 @@ function Inclusao() {
                             <option value="Posters" className="text-black">Posters</option>
                             <option value="Personalizados" className="text-black">Personalizados</option>
                         </select>
+                    </div>
+
+                    <div>
+                        <label className={rotulo}>Cores disponíveis:</label>
+
+                        <div className="grid grid-cols-3 gap-3 text-white font-nunito">
+                            {cores.map(cor => (
+                                <label key={cor.nome} className="flex items-center gap-2">
+                                    <input
+                                        type="checkbox"
+                                        value={cor.nome}
+                                        {...register("cores")}
+                                        className="accent-lilas"
+                                    />
+                                    <span className={`${cor.classe} rounded-full border border-black w-6 h-6`}></span>
+                                    {cor.nome}
+                                </label>
+                            ))}
+                        </div>
+                    </div>
+
+                    <div>
+                        <label className={rotulo}>Tamanhos disponíveis:</label>
+
+                        <div className="flex flex-wrap gap-4 text-white font-nunito">
+                            {tamanhos.map(tamanho => (
+                                <label key={tamanho} className="flex items-center gap-2">
+                                    <input
+                                        type="checkbox"
+                                        value={tamanho}
+                                        {...register("tamanhos")}
+                                        className="accent-lilas"
+                                    />
+                                    {tamanho}
+                                </label>
+                            ))}
+                        </div>
+                    </div>
+
+                    <div>
+                        <label htmlFor="genero" className={rotulo}>Gênero:</label>
+
+                        <select id="genero" required className={campo} {...register("genero")}>
+                            <option value="" className="text-black">Selecione...</option>
+                            <option value="Música" className="text-black">Música</option>
+                            <option value="Séries" className="text-black">Séries</option>
+                            <option value="Filmes" className="text-black">Filmes</option>
+                            <option value="Animes" className="text-black">Animes</option>
+                            <option value="Livros" className="text-black">Livros</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label htmlFor="referencia" className={rotulo}>
+                            Obra ou Artista:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="referencia"
+                            required
+                            className={campo}
+                            {...register("referencia")}
+                        />
                     </div>
 
                     <div>

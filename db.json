@@ -71,6 +71,29 @@
       "descricao": "Caneca com a imagem do personagem Rimdalg",
       "imagem": "",
       "id": 9
+    },
+    {
+      "nome": "Camiseta Kuririn",
+      "preco": 150,
+      "categoria": "Camisetas",
+      "cores": [
+        "Roxo",
+        "Marrom",
+        "Branco",
+        "Preto",
+        "Azul"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Animes",
+      "descricao": "Camiseta do Personagem Kuririn de Dragon Ball",
+      "imagem": "",
+      "referencia": "Dragon Ball",
+      "id": 10
     }
   ],
   "comments": [
