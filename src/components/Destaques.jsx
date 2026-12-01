@@ -29,7 +29,7 @@ function DestaqueMobile() {
 function BannerDestaqueMobile() {
     return (
         <>
-            <img src="" alt="" className="w-full aspect-10/7 rounded-[0.625rem] bg-white" />
+            <img src="./bannerolhogeek.png" alt="" className="w-full aspect-10/7 rounded-[0.625rem] bg-white" />
         </>
     )
 }
@@ -80,7 +80,7 @@ function DestaquePC() {
 function BannerDestaquePC() {
     return (
         <>
-            <img src="" alt="" className="w-full aspect-25/9 rounded-[0.625rem] bg-white" />
+            <img src="./bannerolhogeek.png" alt="" className="w-full aspect-25/9 rounded-[0.625rem] bg-white" />
         </>
     )
 }
