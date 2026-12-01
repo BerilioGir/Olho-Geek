@@ -49,7 +49,7 @@ export function Header() {
       ></div>
 
       {/*menu*/}
-      <aside className={`fixed top-0 left-0 z-50 flex h-full w-full flex-col bg-[#1c1b22] transition-transform duration-300 md:w-[345px] ${menuAberto ? "translate-x-0" : "-translate-x-full"}`}>
+      <aside className={`fixed top-0 left-0 z-50 flex h-full w-full flex-col bg-[#1c1b22] transition-transform duration-300 md:w-86.25 ${menuAberto ? "translate-x-0" : "-translate-x-full"}`}>
         <button onClick={() => setMenuAberto(false)} className="text-white flex items-center gap-3 px-6 py-5">
           <TiThMenu size="1.8rem" />
           <p className="font-nunito text-sm">Menu</p>

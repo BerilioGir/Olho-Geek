@@ -5,86 +5,114 @@
       "nome": "Camiseta Naruto",
       "preco": 59.9,
       "categoria": "Camisetas",
-      "imagem": "",
-      "descricao": "Camiseta amarela de algodão com estampa naruto.",
-      "destaque": false
-    },
-    {
-      "id": 2,
-      "nome": "Camiseta Game Of Thrones",
-      "preco": 64.9,
-      "categoria": "Camisetas",
-      "imagem": "",
-      "descricao": "Camiseta com estampa de game of thrones."
-    },
-    {
-      "id": 3,
-      "nome": "Moletom My Hero Academia",
-      "preco": 149.9,
-      "categoria": "Moletons",
-      "imagem": "",
-      "descricao": "Moletom com capuz e estampa de My Hero Academia."
-    },
-    {
-      "id": 4,
-      "nome": "Moletom Pac Man",
-      "preco": 139.9,
-      "categoria": "Moletons",
-      "imagem": "",
-      "descricao": "Moletom cinza com estampa pixel art de Pac Man."
-    },
-    {
-      "id": 5,
-      "nome": "Caneca Gamer at Work",
-      "preco": 39.9,
-      "categoria": "Acessórios",
-      "imagem": "",
-      "descricao": "Caneca de cerâmica 300ml para gamers trabalhadors."
-    },
-    {
-      "id": 6,
-      "nome": "Chaveiro KPop",
-      "preco": 19.9,
-      "categoria": "Acessórios",
-      "imagem": "",
-      "descricao": "Chaveiro de metal com design do seu artista de KPop favorito.",
-      "destaque": false
-    },
-    {
-      "id": 7,
-      "nome": "Poster Star Wars",
-      "preco": 29.9,
-      "categoria": "Posters",
-      "imagem": "",
-      "descricao": "Poster A3 com arte de Star Wars.",
-      "destaque": false
-    },
-    {
-      "id": 8,
-      "nome": "Camiseta Personalizada",
-      "preco": 79.9,
-      "categoria": "Personalizados",
-      "imagem": "",
-      "descricao": "Camiseta com a arte que você escolher."
-    },
-    {
-      "nome": "Caneca Rimdalg",
-      "preco": 59.9,
-      "categoria": "Personalizados",
-      "descricao": "Caneca com a imagem do personagem Rimdalg",
-      "imagem": "",
-      "id": 9
-    },
-    {
-      "nome": "Camiseta Kuririn",
-      "preco": 150,
-      "categoria": "Camisetas",
+      "imagem": "https://down-br.img.susercontent.com/file/def249f5f95c1d79b54d611c2e72736b",
+      "descricao": "Camiseta Naruto com estampa inspirada em Naruto. Modelo clássico. Foto ilustrativa da estampa.",
       "cores": [
-        "Roxo",
-        "Marrom",
-        "Branco",
         "Preto",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "M",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": true
+    },
+    {
+      "id": 10,
+      "nome": "Camiseta Abbey Road",
+      "preco": 54.9,
+      "categoria": "Camisetas",
+      "imagem": "https://fanworldberlin.de/media/4d/ea/c4/1612385547/Thebeatlesabbeyroad.jpg",
+      "descricao": "Camiseta Abbey Road com estampa inspirada em The Beatles. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "M",
+        "G"
+      ],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 11,
+      "nome": "Camiseta Brasão de Hogwarts",
+      "preco": 49.9,
+      "categoria": "Camisetas",
+      "imagem": "https://poggers.com/cdn/shop/files/Harry-Potter-Hogwarts-Crest-T-Shirt-Black-Unisex-Bioworld_700x700.webp?v=1709319024",
+      "descricao": "Camiseta Brasão de Hogwarts com estampa inspirada em Harry Potter. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Branco",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "G"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 12,
+      "nome": "Camiseta Árvore de Gondor",
+      "preco": 59.9,
+      "categoria": "Camisetas",
+      "imagem": "https://wbshop.com/cdn/shop/products/LOTR-TOG-100011-0001-NAVY-MF.jpg?v=1632334305&width=990",
+      "descricao": "Camiseta Árvore de Gondor com estampa inspirada em O Senhor dos Anéis. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Azul",
+        "Branco",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 13,
+      "nome": "Camiseta Hellfire Club",
+      "preco": 89.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.webshopapp.com/shops/305440/files/420149056/image.jpg",
+      "descricao": "Camiseta Hellfire Club com estampa inspirada em Stranger Things. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Vermelho",
+        "Cinza",
         "Azul"
+      ],
+      "tamanhos": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 14,
+      "nome": "Camiseta Heróis Shonen",
+      "preco": 49.9,
+      "categoria": "Camisetas",
+      "imagem": "https://i.etsystatic.com/65884057/r/il/cf8415/8463242695/il_800x800.8463242695_2vph.jpg",
+      "descricao": "Camiseta Heróis Shonen com estampa inspirada em Naruto, One Piece e Dragon Ball. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Cinza",
+        "Amarelo",
+        "Roxo"
       ],
       "tamanhos": [
         "P",
@@ -93,26 +121,1902 @@
         "GG"
       ],
       "genero": "Animes",
-      "descricao": "Camiseta do Personagem Kuririn de Dragon Ball",
-      "imagem": "",
-      "referencia": "Dragon Ball",
-      "id": 10
+      "referencia": "Naruto, One Piece e Dragon Ball",
+      "destaque": true
     },
     {
-      "nome": "Poster Kami Sama",
-      "preco": 25,
-      "categoria": "Posters",
+      "id": 15,
+      "nome": "Camiseta Aventuras Literárias",
+      "preco": 74.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.awsli.com.br/800x800/0/622/produto/308644223/imgsite-modelos-02-0-masc-1-gljr88t3ld.jpg",
+      "descricao": "Camiseta Aventuras Literárias com estampa inspirada em Clássicos da literatura. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Amarelo",
+        "Branco"
+      ],
+      "tamanhos": [
+        "G",
+        "GG"
+      ],
+      "genero": "Livros",
+      "referencia": "Clássicos da literatura",
+      "destaque": true
+    },
+    {
+      "id": 16,
+      "nome": "Camiseta Naruto — Linha básica",
+      "preco": 84.9,
+      "categoria": "Camisetas",
+      "imagem": "https://down-br.img.susercontent.com/file/def249f5f95c1d79b54d611c2e72736b",
+      "descricao": "Camiseta Naruto com estampa inspirada em Naruto. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 17,
+      "nome": "Camiseta Abbey Road — Linha básica",
+      "preco": 59.9,
+      "categoria": "Camisetas",
+      "imagem": "https://fanworldberlin.de/media/4d/ea/c4/1612385547/Thebeatlesabbeyroad.jpg",
+      "descricao": "Camiseta Abbey Road com estampa inspirada em The Beatles. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 18,
+      "nome": "Camiseta Brasão de Hogwarts — Linha básica",
+      "preco": 59.9,
+      "categoria": "Camisetas",
+      "imagem": "https://poggers.com/cdn/shop/files/Harry-Potter-Hogwarts-Crest-T-Shirt-Black-Unisex-Bioworld_700x700.webp?v=1709319024",
+      "descricao": "Camiseta Brasão de Hogwarts com estampa inspirada em Harry Potter. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Branco"
+      ],
+      "tamanhos": [
+        "GG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 19,
+      "nome": "Camiseta Árvore de Gondor — Linha básica",
+      "preco": 69.9,
+      "categoria": "Camisetas",
+      "imagem": "https://wbshop.com/cdn/shop/products/LOTR-TOG-100011-0001-NAVY-MF.jpg?v=1632334305&width=990",
+      "descricao": "Camiseta Árvore de Gondor com estampa inspirada em O Senhor dos Anéis. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Azul",
+        "Verde",
+        "Amarelo"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 20,
+      "nome": "Camiseta Hellfire Club — Linha básica",
+      "preco": 69.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.webshopapp.com/shops/305440/files/420149056/image.jpg",
+      "descricao": "Camiseta Hellfire Club com estampa inspirada em Stranger Things. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 21,
+      "nome": "Camiseta Heróis Shonen — Linha básica",
+      "preco": 59.9,
+      "categoria": "Camisetas",
+      "imagem": "https://i.etsystatic.com/65884057/r/il/cf8415/8463242695/il_800x800.8463242695_2vph.jpg",
+      "descricao": "Camiseta Heróis Shonen com estampa inspirada em Naruto, One Piece e Dragon Ball. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Cinza",
+        "Verde"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto, One Piece e Dragon Ball",
+      "destaque": false
+    },
+    {
+      "id": 22,
+      "nome": "Camiseta Aventuras Literárias — Linha básica",
+      "preco": 64.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.awsli.com.br/800x800/0/622/produto/308644223/imgsite-modelos-02-0-masc-1-gljr88t3ld.jpg",
+      "descricao": "Camiseta Aventuras Literárias com estampa inspirada em Clássicos da literatura. Versão de catálogo linha básica. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Amarelo"
+      ],
+      "tamanhos": [
+        "G"
+      ],
+      "genero": "Livros",
+      "referencia": "Clássicos da literatura",
+      "destaque": false
+    },
+    {
+      "id": 23,
+      "nome": "Camiseta Naruto — Linha conforto",
+      "preco": 64.9,
+      "categoria": "Camisetas",
+      "imagem": "https://down-br.img.susercontent.com/file/def249f5f95c1d79b54d611c2e72736b",
+      "descricao": "Camiseta Naruto com estampa inspirada em Naruto. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Vermelho",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 24,
+      "nome": "Camiseta Abbey Road — Linha conforto",
+      "preco": 89.9,
+      "categoria": "Camisetas",
+      "imagem": "https://fanworldberlin.de/media/4d/ea/c4/1612385547/Thebeatlesabbeyroad.jpg",
+      "descricao": "Camiseta Abbey Road com estampa inspirada em The Beatles. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Azul"
+      ],
+      "tamanhos": [
+        "M",
+        "GG"
+      ],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 25,
+      "nome": "Camiseta Brasão de Hogwarts — Linha conforto",
+      "preco": 84.9,
+      "categoria": "Camisetas",
+      "imagem": "https://poggers.com/cdn/shop/files/Harry-Potter-Hogwarts-Crest-T-Shirt-Black-Unisex-Bioworld_700x700.webp?v=1709319024",
+      "descricao": "Camiseta Brasão de Hogwarts com estampa inspirada em Harry Potter. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "G",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 26,
+      "nome": "Camiseta Árvore de Gondor — Linha conforto",
+      "preco": 64.9,
+      "categoria": "Camisetas",
+      "imagem": "https://wbshop.com/cdn/shop/products/LOTR-TOG-100011-0001-NAVY-MF.jpg?v=1632334305&width=990",
+      "descricao": "Camiseta Árvore de Gondor com estampa inspirada em O Senhor dos Anéis. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Azul",
+        "Preto"
+      ],
+      "tamanhos": [
+        "G"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 27,
+      "nome": "Camiseta Hellfire Club — Linha conforto",
+      "preco": 59.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.webshopapp.com/shops/305440/files/420149056/image.jpg",
+      "descricao": "Camiseta Hellfire Club com estampa inspirada em Stranger Things. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 28,
+      "nome": "Camiseta Heróis Shonen — Linha conforto",
+      "preco": 94.9,
+      "categoria": "Camisetas",
+      "imagem": "https://i.etsystatic.com/65884057/r/il/cf8415/8463242695/il_800x800.8463242695_2vph.jpg",
+      "descricao": "Camiseta Heróis Shonen com estampa inspirada em Naruto, One Piece e Dragon Ball. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "M"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto, One Piece e Dragon Ball",
+      "destaque": false
+    },
+    {
+      "id": 29,
+      "nome": "Camiseta Aventuras Literárias — Linha conforto",
+      "preco": 89.9,
+      "categoria": "Camisetas",
+      "imagem": "https://cdn.awsli.com.br/800x800/0/622/produto/308644223/imgsite-modelos-02-0-masc-1-gljr88t3ld.jpg",
+      "descricao": "Camiseta Aventuras Literárias com estampa inspirada em Clássicos da literatura. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Livros",
+      "referencia": "Clássicos da literatura",
+      "destaque": false
+    },
+    {
+      "id": 30,
+      "nome": "Camiseta Naruto — Edição premium",
+      "preco": 99.9,
+      "categoria": "Camisetas",
+      "imagem": "https://down-br.img.susercontent.com/file/def249f5f95c1d79b54d611c2e72736b",
+      "descricao": "Camiseta Naruto com estampa inspirada em Naruto. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Marrom",
+        "Azul"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 31,
+      "nome": "Camiseta Abbey Road — Edição premium",
+      "preco": 69.9,
+      "categoria": "Camisetas",
+      "imagem": "https://fanworldberlin.de/media/4d/ea/c4/1612385547/Thebeatlesabbeyroad.jpg",
+      "descricao": "Camiseta Abbey Road com estampa inspirada em The Beatles. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 32,
+      "nome": "Camiseta Brasão de Hogwarts — Edição premium",
+      "preco": 64.9,
+      "categoria": "Camisetas",
+      "imagem": "https://poggers.com/cdn/shop/files/Harry-Potter-Hogwarts-Crest-T-Shirt-Black-Unisex-Bioworld_700x700.webp?v=1709319024",
+      "descricao": "Camiseta Brasão de Hogwarts com estampa inspirada em Harry Potter. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "P",
+        "G",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 3,
+      "nome": "Moletom My Hero Academia",
+      "preco": 149.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/My-Hero-Academia-Deku-and-Bakugo-Panels-Men-s-Black-Graphic-Hoodie-XS_506c9e07-4310-42f5-a572-bf6d5821f98a.40d2f9b052ffa1644c9112f584a195be.jpeg",
+      "descricao": "Moletom My Hero Academia com estampa inspirada em My Hero Academia. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Roxo",
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Animes",
+      "referencia": "My Hero Academia",
+      "destaque": true
+    },
+    {
+      "id": 33,
+      "nome": "Moletom Chapéus de Palha",
+      "preco": 124.9,
+      "categoria": "Moletons",
+      "imagem": "https://manga-imperial.fr/cdn/shop/files/S389351fa33fd47a68009e885213e9623t.webp?v=1696415355&width=1600",
+      "descricao": "Moletom Chapéus de Palha com estampa inspirada em One Piece. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "One Piece",
+      "destaque": false
+    },
+    {
+      "id": 34,
+      "nome": "Moletom Jornada do Anel",
+      "preco": 164.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Hoodie-Lord-Of-The-Rings-Ring-Journey-Apparel-Pullover-Hoodie-Black_7ee3ce42-7171-4c70-bb09-a2b4a7f6a828.1f23d0120ba166ba80a1abc5c290be26.jpeg",
+      "descricao": "Moletom Jornada do Anel com estampa inspirada em O Senhor dos Anéis. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 35,
+      "nome": "Moletom Stranger Things",
+      "preco": 189.9,
+      "categoria": "Moletons",
+      "imagem": "https://assets.juksy.com/files/articles/84170/800x_100_w-5bd859c019ce3.JPG",
+      "descricao": "Moletom Stranger Things com estampa inspirada em Stranger Things. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Verde"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 36,
+      "nome": "Moletom Metallica",
+      "preco": 144.9,
+      "categoria": "Moletons",
+      "imagem": "https://assai.co.uk/cdn/shop/files/21c974bd-4e10-4285-9244-2875e2e399d0_700x700.jpg?v=1732555518",
+      "descricao": "Moletom Metallica com estampa inspirada em Metallica. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "M"
+      ],
+      "genero": "Música",
+      "referencia": "Metallica",
+      "destaque": true
+    },
+    {
+      "id": 39,
+      "nome": "Moletom Heróis no Ramen",
+      "preco": 129.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Anime-Heroes-Hoodie-GD-Anime-T-shirt-Graphic-Anime-Tee-Anime-Apparel-Anime-Shirt-Gift-for-Anime-Fan-Japanese-Kawaii-Aesthetic_7459d0cf-b2b3-4bc3-adba-34c03776caf8.52d1384a519a61d4fbd6f613f2b57400.jpeg",
+      "descricao": "Moletom Heróis no Ramen com estampa inspirada em Animes Shonen. Modelo clássico. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Vermelho",
+        "Verde"
+      ],
+      "tamanhos": [
+        "P"
+      ],
+      "genero": "Animes",
+      "referencia": "Animes Shonen",
+      "destaque": false
+    },
+    {
+      "id": 40,
+      "nome": "Moletom My Hero Academia — Linha conforto",
+      "preco": 124.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/My-Hero-Academia-Deku-and-Bakugo-Panels-Men-s-Black-Graphic-Hoodie-XS_506c9e07-4310-42f5-a572-bf6d5821f98a.40d2f9b052ffa1644c9112f584a195be.jpeg",
+      "descricao": "Moletom My Hero Academia com estampa inspirada em My Hero Academia. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "M",
+        "G"
+      ],
+      "genero": "Animes",
+      "referencia": "My Hero Academia",
+      "destaque": false
+    },
+    {
+      "id": 41,
+      "nome": "Moletom Chapéus de Palha — Linha conforto",
+      "preco": 134.9,
+      "categoria": "Moletons",
+      "imagem": "https://manga-imperial.fr/cdn/shop/files/S389351fa33fd47a68009e885213e9623t.webp?v=1696415355&width=1600",
+      "descricao": "Moletom Chapéus de Palha com estampa inspirada em One Piece. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Marrom",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "One Piece",
+      "destaque": false
+    },
+    {
+      "id": 42,
+      "nome": "Moletom Jornada do Anel — Linha conforto",
+      "preco": 144.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Hoodie-Lord-Of-The-Rings-Ring-Journey-Apparel-Pullover-Hoodie-Black_7ee3ce42-7171-4c70-bb09-a2b4a7f6a828.1f23d0120ba166ba80a1abc5c290be26.jpeg",
+      "descricao": "Moletom Jornada do Anel com estampa inspirada em O Senhor dos Anéis. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 43,
+      "nome": "Moletom Stranger Things — Linha conforto",
+      "preco": 194.9,
+      "categoria": "Moletons",
+      "imagem": "https://assets.juksy.com/files/articles/84170/800x_100_w-5bd859c019ce3.JPG",
+      "descricao": "Moletom Stranger Things com estampa inspirada em Stranger Things. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "M"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 44,
+      "nome": "Moletom Metallica — Linha conforto",
+      "preco": 139.9,
+      "categoria": "Moletons",
+      "imagem": "https://assai.co.uk/cdn/shop/files/21c974bd-4e10-4285-9244-2875e2e399d0_700x700.jpg?v=1732555518",
+      "descricao": "Moletom Metallica com estampa inspirada em Metallica. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Azul"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G"
+      ],
+      "genero": "Música",
+      "referencia": "Metallica",
+      "destaque": false
+    },
+    {
+      "id": 47,
+      "nome": "Moletom Heróis no Ramen — Linha conforto",
+      "preco": 134.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Anime-Heroes-Hoodie-GD-Anime-T-shirt-Graphic-Anime-Tee-Anime-Apparel-Anime-Shirt-Gift-for-Anime-Fan-Japanese-Kawaii-Aesthetic_7459d0cf-b2b3-4bc3-adba-34c03776caf8.52d1384a519a61d4fbd6f613f2b57400.jpeg",
+      "descricao": "Moletom Heróis no Ramen com estampa inspirada em Animes Shonen. Versão de catálogo linha conforto. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Animes",
+      "referencia": "Animes Shonen",
+      "destaque": false
+    },
+    {
+      "id": 48,
+      "nome": "Moletom My Hero Academia — Edição premium",
+      "preco": 159.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/My-Hero-Academia-Deku-and-Bakugo-Panels-Men-s-Black-Graphic-Hoodie-XS_506c9e07-4310-42f5-a572-bf6d5821f98a.40d2f9b052ffa1644c9112f584a195be.jpeg",
+      "descricao": "Moletom My Hero Academia com estampa inspirada em My Hero Academia. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "genero": "Animes",
+      "referencia": "My Hero Academia",
+      "destaque": false
+    },
+    {
+      "id": 49,
+      "nome": "Moletom Chapéus de Palha — Edição premium",
+      "preco": 184.9,
+      "categoria": "Moletons",
+      "imagem": "https://manga-imperial.fr/cdn/shop/files/S389351fa33fd47a68009e885213e9623t.webp?v=1696415355&width=1600",
+      "descricao": "Moletom Chapéus de Palha com estampa inspirada em One Piece. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "G",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "One Piece",
+      "destaque": false
+    },
+    {
+      "id": 50,
+      "nome": "Moletom Jornada do Anel — Edição premium",
+      "preco": 194.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Hoodie-Lord-Of-The-Rings-Ring-Journey-Apparel-Pullover-Hoodie-Black_7ee3ce42-7171-4c70-bb09-a2b4a7f6a828.1f23d0120ba166ba80a1abc5c290be26.jpeg",
+      "descricao": "Moletom Jornada do Anel com estampa inspirada em O Senhor dos Anéis. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Marrom",
+        "Branco"
+      ],
+      "tamanhos": [
+        "M",
+        "XGG"
+      ],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 51,
+      "nome": "Moletom Stranger Things — Edição premium",
+      "preco": 184.9,
+      "categoria": "Moletons",
+      "imagem": "https://assets.juksy.com/files/articles/84170/800x_100_w-5bd859c019ce3.JPG",
+      "descricao": "Moletom Stranger Things com estampa inspirada em Stranger Things. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "G",
+        "GG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 52,
+      "nome": "Moletom Metallica — Edição premium",
+      "preco": 194.9,
+      "categoria": "Moletons",
+      "imagem": "https://assai.co.uk/cdn/shop/files/21c974bd-4e10-4285-9244-2875e2e399d0_700x700.jpg?v=1732555518",
+      "descricao": "Moletom Metallica com estampa inspirada em Metallica. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "Metallica",
+      "destaque": false
+    },
+    {
+      "id": 55,
+      "nome": "Moletom Heróis no Ramen — Edição premium",
+      "preco": 194.9,
+      "categoria": "Moletons",
+      "imagem": "https://i5.walmartimages.com/seo/Anime-Heroes-Hoodie-GD-Anime-T-shirt-Graphic-Anime-Tee-Anime-Apparel-Anime-Shirt-Gift-for-Anime-Fan-Japanese-Kawaii-Aesthetic_7459d0cf-b2b3-4bc3-adba-34c03776caf8.52d1384a519a61d4fbd6f613f2b57400.jpeg",
+      "descricao": "Moletom Heróis no Ramen com estampa inspirada em Animes Shonen. Versão de catálogo edição premium. Foto ilustrativa da estampa.",
+      "cores": [
+        "Preto",
+        "Amarelo"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Animes Shonen",
+      "destaque": false
+    },
+    {
+      "id": 56,
+      "nome": "Kit Caneca e Chaveiro Gojo",
+      "preco": 34.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.meesho.com/images/products/437312077/96w9e_512.jpg",
+      "descricao": "Kit Caneca e Chaveiro Gojo, inspirado em Jujutsu Kaisen. Modelo individual de catálogo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Roxo",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Jujutsu Kaisen",
+      "destaque": false
+    },
+    {
+      "id": 57,
+      "nome": "Caneca Brasão de Hogwarts",
+      "preco": 39.9,
+      "categoria": "Acessórios",
+      "imagem": "https://www.lojadacrianca.net/i/a/l/c/caneca-hogwarts-harry-potter.jpg",
+      "descricao": "Caneca Brasão de Hogwarts, inspirado em Harry Potter. Modelo individual de catálogo. Foto ilustrativa do modelo.",
       "cores": [
         "Vermelho",
+        "Azul"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 58,
+      "nome": "Chaveiro Hellfire Club",
+      "preco": 24.9,
+      "categoria": "Acessórios",
+      "imagem": "https://cdn.media.amplience.net/s/hottopic/17602410_hi",
+      "descricao": "Chaveiro Hellfire Club, inspirado em Stranger Things. Modelo individual de catálogo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Azul"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 59,
+      "nome": "Caneca Abbey Road",
+      "preco": 49.9,
+      "categoria": "Acessórios",
+      "imagem": "https://www.temptationgifts.com/media/catalog/product/cache/88ed293673b04db4c3685328b86fe612/h/a/half-moon-bay-mugbbts03-the-beatles-abbey-road-mug-03.jpg",
+      "descricao": "Caneca Abbey Road, inspirado em The Beatles. Modelo individual de catálogo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco",
+        "Amarelo",
+        "Cinza",
+        "Vermelho"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 60,
+      "nome": "Caneca Central Perk",
+      "preco": 59.9,
+      "categoria": "Acessórios",
+      "imagem": "https://i5.walmartimages.com/asr/793e04d8-88c6-47b8-855b-27cc797472be.09a933b09acd65584645b709c53b0ada.jpeg",
+      "descricao": "Caneca Central Perk, inspirado em Friends. Modelo individual de catálogo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Friends",
+      "destaque": true
+    },
+    {
+      "id": 62,
+      "nome": "Chaveiro Nuvem Akatsuki",
+      "preco": 44.9,
+      "categoria": "Acessórios",
+      "imagem": "https://www.geekatmosphere.com/productos/imagenes/img_51887_f068a5db4bd6c158cf5493d04f7a0a6d_20.jpg",
+      "descricao": "Chaveiro Nuvem Akatsuki, inspirado em Naruto. Modelo individual de catálogo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 63,
+      "nome": "Kit Caneca e Chaveiro Gojo — Kit com 2",
+      "preco": 70.22,
+      "categoria": "Acessórios",
+      "imagem": "https://images.meesho.com/images/products/437312077/96w9e_512.jpg",
+      "descricao": "Kit Caneca e Chaveiro Gojo, inspirado em Jujutsu Kaisen. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Roxo",
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Jujutsu Kaisen",
+      "destaque": false
+    },
+    {
+      "id": 64,
+      "nome": "Caneca Brasão de Hogwarts — Kit com 2",
+      "preco": 123.02,
+      "categoria": "Acessórios",
+      "imagem": "https://www.lojadacrianca.net/i/a/l/c/caneca-hogwarts-harry-potter.jpg",
+      "descricao": "Caneca Brasão de Hogwarts, inspirado em Harry Potter. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho",
+        "Amarelo",
+        "Roxo",
+        "Preto"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 65,
+      "nome": "Chaveiro Hellfire Club — Kit com 2",
+      "preco": 114.22,
+      "categoria": "Acessórios",
+      "imagem": "https://cdn.media.amplience.net/s/hottopic/17602410_hi",
+      "descricao": "Chaveiro Hellfire Club, inspirado em Stranger Things. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Roxo"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 66,
+      "nome": "Caneca Abbey Road — Kit com 2",
+      "preco": 105.42,
+      "categoria": "Acessórios",
+      "imagem": "https://www.temptationgifts.com/media/catalog/product/cache/88ed293673b04db4c3685328b86fe612/h/a/half-moon-bay-mugbbts03-the-beatles-abbey-road-mug-03.jpg",
+      "descricao": "Caneca Abbey Road, inspirado em The Beatles. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 67,
+      "nome": "Caneca Central Perk — Kit com 2",
+      "preco": 43.82,
+      "categoria": "Acessórios",
+      "imagem": "https://i5.walmartimages.com/asr/793e04d8-88c6-47b8-855b-27cc797472be.09a933b09acd65584645b709c53b0ada.jpeg",
+      "descricao": "Caneca Central Perk, inspirado em Friends. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Friends",
+      "destaque": false
+    },
+    {
+      "id": 69,
+      "nome": "Chaveiro Nuvem Akatsuki — Kit com 2",
+      "preco": 96.62,
+      "categoria": "Acessórios",
+      "imagem": "https://www.geekatmosphere.com/productos/imagenes/img_51887_f068a5db4bd6c158cf5493d04f7a0a6d_20.jpg",
+      "descricao": "Chaveiro Nuvem Akatsuki, inspirado em Naruto. Conjunto com 2 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho",
+        "Azul",
+        "Cinza",
+        "Verde"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 70,
+      "nome": "Kit Caneca e Chaveiro Gojo — Kit com 3",
+      "preco": 118.54,
+      "categoria": "Acessórios",
+      "imagem": "https://images.meesho.com/images/products/437312077/96w9e_512.jpg",
+      "descricao": "Kit Caneca e Chaveiro Gojo, inspirado em Jujutsu Kaisen. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Roxo"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Jujutsu Kaisen",
+      "destaque": false
+    },
+    {
+      "id": 71,
+      "nome": "Caneca Brasão de Hogwarts — Kit com 3",
+      "preco": 131.74,
+      "categoria": "Acessórios",
+      "imagem": "https://www.lojadacrianca.net/i/a/l/c/caneca-hogwarts-harry-potter.jpg",
+      "descricao": "Caneca Brasão de Hogwarts, inspirado em Harry Potter. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho",
+        "Marrom"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 72,
+      "nome": "Chaveiro Hellfire Club — Kit com 3",
+      "preco": 52.54,
+      "categoria": "Acessórios",
+      "imagem": "https://cdn.media.amplience.net/s/hottopic/17602410_hi",
+      "descricao": "Chaveiro Hellfire Club, inspirado em Stranger Things. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Preto",
+        "Vermelho",
+        "Branco",
+        "Amarelo"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 73,
+      "nome": "Caneca Abbey Road — Kit com 3",
+      "preco": 158.14,
+      "categoria": "Acessórios",
+      "imagem": "https://www.temptationgifts.com/media/catalog/product/cache/88ed293673b04db4c3685328b86fe612/h/a/half-moon-bay-mugbbts03-the-beatles-abbey-road-mug-03.jpg",
+      "descricao": "Caneca Abbey Road, inspirado em The Beatles. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco",
+        "Marrom"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 74,
+      "nome": "Caneca Central Perk — Kit com 3",
+      "preco": 65.74,
+      "categoria": "Acessórios",
+      "imagem": "https://i5.walmartimages.com/asr/793e04d8-88c6-47b8-855b-27cc797472be.09a933b09acd65584645b709c53b0ada.jpeg",
+      "descricao": "Caneca Central Perk, inspirado em Friends. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Branco",
+        "Azul",
+        "Verde",
+        "Roxo"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Friends",
+      "destaque": false
+    },
+    {
+      "id": 76,
+      "nome": "Chaveiro Nuvem Akatsuki — Kit com 3",
+      "preco": 144.94,
+      "categoria": "Acessórios",
+      "imagem": "https://www.geekatmosphere.com/productos/imagenes/img_51887_f068a5db4bd6c158cf5493d04f7a0a6d_20.jpg",
+      "descricao": "Chaveiro Nuvem Akatsuki, inspirado em Naruto. Conjunto com 3 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho",
+        "Azul"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Naruto",
+      "destaque": false
+    },
+    {
+      "id": 77,
+      "nome": "Kit Caneca e Chaveiro Gojo — Kit com 4",
+      "preco": 210.85,
+      "categoria": "Acessórios",
+      "imagem": "https://images.meesho.com/images/products/437312077/96w9e_512.jpg",
+      "descricao": "Kit Caneca e Chaveiro Gojo, inspirado em Jujutsu Kaisen. Conjunto com 4 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Roxo",
+        "Verde",
+        "Cinza",
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Jujutsu Kaisen",
+      "destaque": true
+    },
+    {
+      "id": 78,
+      "nome": "Caneca Brasão de Hogwarts — Kit com 4",
+      "preco": 105.25,
+      "categoria": "Acessórios",
+      "imagem": "https://www.lojadacrianca.net/i/a/l/c/caneca-hogwarts-harry-potter.jpg",
+      "descricao": "Caneca Brasão de Hogwarts, inspirado em Harry Potter. Conjunto com 4 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Vermelho",
+        "Azul"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": true
+    },
+    {
+      "id": 79,
+      "nome": "Chaveiro Hellfire Club — Kit com 4",
+      "preco": 87.65,
+      "categoria": "Acessórios",
+      "imagem": "https://cdn.media.amplience.net/s/hottopic/17602410_hi",
+      "descricao": "Chaveiro Hellfire Club, inspirado em Stranger Things. Conjunto com 4 unidades do modelo. Foto ilustrativa do modelo.",
+      "cores": [
+        "Preto",
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 80,
+      "nome": "Poster Akira",
+      "preco": 69.9,
+      "categoria": "Posters",
+      "imagem": "https://acdn-us.mitiendanube.com/stores/593/401/products/c1812-poster-akira-1988-011-2233dfe5ce549d5a0a16198059690008-1024-1024.webp",
+      "descricao": "Poster decorativo inspirado em Akira, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Amarelo"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Akira",
+      "destaque": false
+    },
+    {
+      "id": 81,
+      "nome": "Poster Dragon Ball Z",
+      "preco": 39.9,
+      "categoria": "Posters",
+      "imagem": "https://pwa-api.eva.ua/img/0/0/resize/1/3/1336775_1_1754056075.jpg",
+      "descricao": "Poster decorativo inspirado em Dragon Ball, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Vermelho",
+        "Azul",
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Dragon Ball",
+      "destaque": false
+    },
+    {
+      "id": 82,
+      "nome": "Poster Abbey Road",
+      "preco": 59.9,
+      "categoria": "Posters",
+      "imagem": "https://exclusivesignings.com.au/cdn/shop/files/pp35185-the-beatles-abbey-road-poster-exclusive-signings-03.jpg?v=1701923856&width=1445",
+      "descricao": "Poster decorativo inspirado em The Beatles, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Roxo",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 83,
+      "nome": "Poster Mapa da Terra Média",
+      "preco": 59.9,
+      "categoria": "Posters",
+      "imagem": "https://a.allegroimg.com/original/1130b5/cfd0c5114253983d88e07e8cfacd/Mapa-Srodziemia-The-Lord-of-the-Rings-Plakat-Wladca-Pierscieni-91-5x61-cm-Marka-Pyramid-International",
+      "descricao": "Poster decorativo inspirado em O Senhor dos Anéis, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Marrom",
+        "Cinza",
+        "Vermelho"
+      ],
+      "tamanhos": [],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 84,
+      "nome": "Poster Hawkins",
+      "preco": 59.9,
+      "categoria": "Posters",
+      "imagem": "https://flex-designs.com/cdn/shop/files/FLXPOS01145_01_1acacf05-fe5b-4e2a-bf28-f4a6d307b319.jpg?v=1758613734",
+      "descricao": "Poster decorativo inspirado em Stranger Things, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 85,
+      "nome": "Poster Batman 1989",
+      "preco": 29.9,
+      "categoria": "Posters",
+      "imagem": "https://shop-cdn1-2.vigbo.tech/shops/12d3559d47714464028bddaa91a8c3ff/products/22588203/images/2-117339891b3eff770c1f774e949ef067.jpg",
+      "descricao": "Poster decorativo inspirado em Batman, formato clássico. Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Batman",
+      "destaque": false
+    },
+    {
+      "id": 87,
+      "nome": "Poster Akira — A4",
+      "preco": 34.9,
+      "categoria": "Posters",
+      "imagem": "https://acdn-us.mitiendanube.com/stores/593/401/products/c1812-poster-akira-1988-011-2233dfe5ce549d5a0a16198059690008-1024-1024.webp",
+      "descricao": "Poster decorativo inspirado em Akira, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Akira",
+      "destaque": false
+    },
+    {
+      "id": 88,
+      "nome": "Poster Dragon Ball Z — A4",
+      "preco": 74.9,
+      "categoria": "Posters",
+      "imagem": "https://pwa-api.eva.ua/img/0/0/resize/1/3/1336775_1_1754056075.jpg",
+      "descricao": "Poster decorativo inspirado em Dragon Ball, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Branco",
         "Amarelo",
         "Marrom"
       ],
       "tamanhos": [],
       "genero": "Animes",
-      "descricao": "Poster",
-      "imagem": "",
       "referencia": "Dragon Ball",
-      "id": 11
+      "destaque": false
+    },
+    {
+      "id": 89,
+      "nome": "Poster Abbey Road — A4",
+      "preco": 64.9,
+      "categoria": "Posters",
+      "imagem": "https://exclusivesignings.com.au/cdn/shop/files/pp35185-the-beatles-abbey-road-poster-exclusive-signings-03.jpg?v=1701923856&width=1445",
+      "descricao": "Poster decorativo inspirado em The Beatles, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Amarelo",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 90,
+      "nome": "Poster Mapa da Terra Média — A4",
+      "preco": 69.9,
+      "categoria": "Posters",
+      "imagem": "https://a.allegroimg.com/original/1130b5/cfd0c5114253983d88e07e8cfacd/Mapa-Srodziemia-The-Lord-of-the-Rings-Plakat-Wladca-Pierscieni-91-5x61-cm-Marka-Pyramid-International",
+      "descricao": "Poster decorativo inspirado em O Senhor dos Anéis, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Marrom",
+        "Azul",
+        "Verde"
+      ],
+      "tamanhos": [],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 91,
+      "nome": "Poster Hawkins — A4",
+      "preco": 64.9,
+      "categoria": "Posters",
+      "imagem": "https://flex-designs.com/cdn/shop/files/FLXPOS01145_01_1acacf05-fe5b-4e2a-bf28-f4a6d307b319.jpg?v=1758613734",
+      "descricao": "Poster decorativo inspirado em Stranger Things, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Verde",
+        "Azul",
+        "Amarelo"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 92,
+      "nome": "Poster Batman 1989 — A4",
+      "preco": 54.9,
+      "categoria": "Posters",
+      "imagem": "https://shop-cdn1-2.vigbo.tech/shops/12d3559d47714464028bddaa91a8c3ff/products/22588203/images/2-117339891b3eff770c1f774e949ef067.jpg",
+      "descricao": "Poster decorativo inspirado em Batman, A4 (21 x 29,7 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Cinza",
+        "Branco",
+        "Vermelho"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Batman",
+      "destaque": true
+    },
+    {
+      "id": 94,
+      "nome": "Poster Akira — A3",
+      "preco": 89.9,
+      "categoria": "Posters",
+      "imagem": "https://acdn-us.mitiendanube.com/stores/593/401/products/c1812-poster-akira-1988-011-2233dfe5ce549d5a0a16198059690008-1024-1024.webp",
+      "descricao": "Poster decorativo inspirado em Akira, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Branco",
+        "Amarelo",
+        "Vermelho"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Akira",
+      "destaque": false
+    },
+    {
+      "id": 95,
+      "nome": "Poster Dragon Ball Z — A3",
+      "preco": 89.9,
+      "categoria": "Posters",
+      "imagem": "https://pwa-api.eva.ua/img/0/0/resize/1/3/1336775_1_1754056075.jpg",
+      "descricao": "Poster decorativo inspirado em Dragon Ball, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Vermelho",
+        "Cinza"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Dragon Ball",
+      "destaque": false
+    },
+    {
+      "id": 96,
+      "nome": "Poster Abbey Road — A3",
+      "preco": 59.9,
+      "categoria": "Posters",
+      "imagem": "https://exclusivesignings.com.au/cdn/shop/files/pp35185-the-beatles-abbey-road-poster-exclusive-signings-03.jpg?v=1701923856&width=1445",
+      "descricao": "Poster decorativo inspirado em The Beatles, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [],
+      "genero": "Música",
+      "referencia": "The Beatles",
+      "destaque": false
+    },
+    {
+      "id": 97,
+      "nome": "Poster Mapa da Terra Média — A3",
+      "preco": 84.9,
+      "categoria": "Posters",
+      "imagem": "https://a.allegroimg.com/original/1130b5/cfd0c5114253983d88e07e8cfacd/Mapa-Srodziemia-The-Lord-of-the-Rings-Plakat-Wladca-Pierscieni-91-5x61-cm-Marka-Pyramid-International",
+      "descricao": "Poster decorativo inspirado em O Senhor dos Anéis, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Marrom",
+        "Verde",
+        "Branco"
+      ],
+      "tamanhos": [],
+      "genero": "Livros",
+      "referencia": "O Senhor dos Anéis",
+      "destaque": false
+    },
+    {
+      "id": 98,
+      "nome": "Poster Hawkins — A3",
+      "preco": 74.9,
+      "categoria": "Posters",
+      "imagem": "https://flex-designs.com/cdn/shop/files/FLXPOS01145_01_1acacf05-fe5b-4e2a-bf28-f4a6d307b319.jpg?v=1758613734",
+      "descricao": "Poster decorativo inspirado em Stranger Things, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Azul"
+      ],
+      "tamanhos": [],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 99,
+      "nome": "Poster Batman 1989 — A3",
+      "preco": 79.9,
+      "categoria": "Posters",
+      "imagem": "https://shop-cdn1-2.vigbo.tech/shops/12d3559d47714464028bddaa91a8c3ff/products/22588203/images/2-117339891b3eff770c1f774e949ef067.jpg",
+      "descricao": "Poster decorativo inspirado em Batman, A3 (29,7 x 42 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Verde"
+      ],
+      "tamanhos": [],
+      "genero": "Filmes",
+      "referencia": "Batman",
+      "destaque": false
+    },
+    {
+      "id": 101,
+      "nome": "Poster Akira — A2",
+      "preco": 59.9,
+      "categoria": "Posters",
+      "imagem": "https://acdn-us.mitiendanube.com/stores/593/401/products/c1812-poster-akira-1988-011-2233dfe5ce549d5a0a16198059690008-1024-1024.webp",
+      "descricao": "Poster decorativo inspirado em Akira, A2 (42 x 59,4 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Amarelo"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Akira",
+      "destaque": false
+    },
+    {
+      "id": 102,
+      "nome": "Poster Dragon Ball Z — A2",
+      "preco": 69.9,
+      "categoria": "Posters",
+      "imagem": "https://pwa-api.eva.ua/img/0/0/resize/1/3/1336775_1_1754056075.jpg",
+      "descricao": "Poster decorativo inspirado em Dragon Ball, A2 (42 x 59,4 cm). Foto ilustrativa da arte e apresentação.",
+      "cores": [
+        "Preto",
+        "Marrom"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "referencia": "Dragon Ball",
+      "destaque": false
+    },
+    {
+      "id": 103,
+      "nome": "Camiseta Harry Potter Personalizada — Nome",
+      "preco": 114.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de nome. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 104,
+      "nome": "Camiseta Hellfire Personalizada — Nome",
+      "preco": 84.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de nome. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "P",
+        "M"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 105,
+      "nome": "Camiseta Banda de Rock Personalizada — Nome",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de nome. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": false
+    },
+    {
+      "id": 106,
+      "nome": "Moletom Nezuko Personalizado — Nome",
+      "preco": 169.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de nome. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "GG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": false
+    },
+    {
+      "id": 107,
+      "nome": "Camiseta Harry Potter Personalizada — Apelido",
+      "preco": 104.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de apelido. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 108,
+      "nome": "Camiseta Hellfire Personalizada — Apelido",
+      "preco": 109.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de apelido. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Vermelho",
+        "Azul",
+        "Amarelo"
+      ],
+      "tamanhos": [
+        "P",
+        "G",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 109,
+      "nome": "Camiseta Banda de Rock Personalizada — Apelido",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de apelido. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Azul"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": false
+    },
+    {
+      "id": 110,
+      "nome": "Moletom Nezuko Personalizado — Apelido",
+      "preco": 134.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de apelido. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": false
+    },
+    {
+      "id": 111,
+      "nome": "Camiseta Harry Potter Personalizada — Iniciais",
+      "preco": 114.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de iniciais. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco",
+        "Azul",
+        "Verde"
+      ],
+      "tamanhos": [
+        "G"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 112,
+      "nome": "Camiseta Hellfire Personalizada — Iniciais",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de iniciais. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Cinza",
+        "Amarelo"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 113,
+      "nome": "Camiseta Banda de Rock Personalizada — Iniciais",
+      "preco": 99.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de iniciais. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Roxo"
+      ],
+      "tamanhos": [
+        "M"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": false
+    },
+    {
+      "id": 114,
+      "nome": "Moletom Nezuko Personalizado — Iniciais",
+      "preco": 164.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de iniciais. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho",
+        "Branco",
+        "Cinza",
+        "Verde"
+      ],
+      "tamanhos": [
+        "GG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": false
+    },
+    {
+      "id": 115,
+      "nome": "Camiseta Harry Potter Personalizada — Nome e número",
+      "preco": 109.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de nome e número. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco",
+        "Vermelho",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 116,
+      "nome": "Camiseta Hellfire Personalizada — Nome e número",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de nome e número. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Verde"
+      ],
+      "tamanhos": [
+        "M"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 117,
+      "nome": "Camiseta Banda de Rock Personalizada — Nome e número",
+      "preco": 79.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de nome e número. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": true
+    },
+    {
+      "id": 118,
+      "nome": "Moletom Nezuko Personalizado — Nome e número",
+      "preco": 144.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de nome e número. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": false
+    },
+    {
+      "id": 119,
+      "nome": "Camiseta Harry Potter Personalizada — Frase curta",
+      "preco": 94.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de frase curta. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 120,
+      "nome": "Camiseta Hellfire Personalizada — Frase curta",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de frase curta. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto"
+      ],
+      "tamanhos": [
+        "P"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": false
+    },
+    {
+      "id": 121,
+      "nome": "Camiseta Banda de Rock Personalizada — Frase curta",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de frase curta. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Vermelho"
+      ],
+      "tamanhos": [
+        "P",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": false
+    },
+    {
+      "id": 122,
+      "nome": "Moletom Nezuko Personalizado — Frase curta",
+      "preco": 144.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de frase curta. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": true
+    },
+    {
+      "id": 123,
+      "nome": "Camiseta Harry Potter Personalizada — Nome e data",
+      "preco": 79.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/22939968/r/il/21c85e/2821217458/il_fullxfull.2821217458_7oqb.jpg",
+      "descricao": "Peça temática inspirada em Harry Potter, com personalização de nome e data. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Branco",
+        "Verde",
+        "Cinza",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Filmes",
+      "referencia": "Harry Potter",
+      "destaque": false
+    },
+    {
+      "id": 124,
+      "nome": "Camiseta Hellfire Personalizada — Nome e data",
+      "preco": 89.9,
+      "categoria": "Personalizados",
+      "imagem": "https://www.netflix.shop/cdn/shop/files/ST-PFE-1225-HFP_100926_MF_1500x.jpg?v=1765488940",
+      "descricao": "Peça temática inspirada em Stranger Things, com personalização de nome e data. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Cinza"
+      ],
+      "tamanhos": [
+        "P",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Séries",
+      "referencia": "Stranger Things",
+      "destaque": true
+    },
+    {
+      "id": 125,
+      "nome": "Camiseta Banda de Rock Personalizada — Nome e data",
+      "preco": 114.9,
+      "categoria": "Personalizados",
+      "imagem": "https://i.etsystatic.com/44500389/r/il/79c535/7078917398/il_fullxfull.7078917398_9m06.jpg",
+      "descricao": "Peça temática inspirada em Rock — banda à escolha, com personalização de nome e data. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Preto",
+        "Vermelho"
+      ],
+      "tamanhos": [
+        "M"
+      ],
+      "genero": "Música",
+      "referencia": "Rock — banda à escolha",
+      "destaque": false
+    },
+    {
+      "id": 126,
+      "nome": "Moletom Nezuko Personalizado — Nome e data",
+      "preco": 154.9,
+      "categoria": "Personalizados",
+      "imagem": "https://static.wixstatic.com/media/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/dcf426_c286136110bd4bf19009cda8212a2627~mv2.png",
+      "descricao": "Peça temática inspirada em Demon Slayer, com personalização de nome e data. Foto ilustrativa de referência; a arte final pode variar.",
+      "cores": [
+        "Vermelho",
+        "Azul",
+        "Marrom"
+      ],
+      "tamanhos": [
+        "M",
+        "GG",
+        "XGG"
+      ],
+      "genero": "Animes",
+      "referencia": "Demon Slayer",
+      "destaque": false
     }
   ],
   "comments": [
