@@ -1,5 +1,5 @@
 import { useForm } from "react-hook-form"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Header } from "./components/Header"
 import { Footer } from "./components/Footer"
 import { CardProduto } from "./components/CardProduto"

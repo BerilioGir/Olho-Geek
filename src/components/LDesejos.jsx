@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { CardProduto } from "./CardProduto";
+import { CardProduto, consultarFavoritos } from "./CardProduto";
 import { API_URL } from "../Api";
 
 export function LDesejos() {
     const [produtos, setProdutos] = useState([]);
     const [erro, setErro] = useState(false);
+    const [favoritos, setFavoritos] = useState(consultarFavoritos());
 
     useEffect(() => {
         fetch(`${API_URL}/produtos`)
@@ -12,6 +13,22 @@ export function LDesejos() {
             .then((dados) => setProdutos(dados))
             .catch(() => setErro(true));
     }, []);
+
+    useEffect(() => {
+        function atualizar() {
+            setFavoritos(consultarFavoritos())
+        }
+
+        window.addEventListener("favoritosAlterados", atualizar)
+
+        return () => {
+            window.removeEventListener("favoritosAlterados", atualizar)
+        }
+    }, [])
+
+    const produtosFavoritos = produtos.filter(
+        produto => favoritos.includes(produto.id)
+    )
 
     return (
         <div>
@@ -22,11 +39,11 @@ export function LDesejos() {
             )}
 
             <div className="block md:hidden">
-                <ProdutosMobile produtos={produtos} />
+                <ProdutosMobile produtos={produtosFavoritos} />
             </div>
 
             <div className="hidden md:block">
-                <ProdutosPC produtos={produtos} />
+                <ProdutosPC produtos={produtosFavoritos} />
             </div>
         </div>
     )
@@ -36,8 +53,14 @@ function ProdutosMobile({ produtos }) {
     return (
         <div className="flex flex-col gap-10 items-center py-12">
             <h1 className="text-[2rem] font-nunito text-white font-bold">Lista de Desejos</h1>
-            <GridProdutosMobile produtos={produtos} />
-            <SeletorPaginaMobile/>
+            {produtos.length > 0 ? (
+                <GridProdutosMobile produtos={produtos} />
+            ) : (
+                <p className="text-white text-center font-nunito">
+                    Sua lista de desejos está vazia.
+                </p>
+            )}
+            <SeletorPaginaMobile />
         </div>
     )
 }
@@ -55,12 +78,12 @@ function GridProdutosMobile({ produtos }) {
 function SeletorPaginaMobile() {
     return (
         <div className="grid grid-cols-[repeat(6,max-content)] justify-between w-[75%] mx-auto my-8">
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
         </div>
     )
 }
@@ -74,8 +97,14 @@ function ProdutosPC({ produtos }) {
                     <option value="">Filtrar</option>
                 </select>
             </div>
-            <GridProdutosPC produtos={produtos} />
-            <SeletorPaginaPC/>
+            {produtos.length > 0 ? (
+                <GridProdutosPC produtos={produtos} />
+            ) : (
+                <p className="text-white text-center font-nunito">
+                    Sua lista de desejos está vazia.
+                </p>
+            )}
+            <SeletorPaginaPC />
         </div>
     )
 }
@@ -93,12 +122,12 @@ function GridProdutosPC({ produtos }) {
 function SeletorPaginaPC() {
     return (
         <div className="grid grid-cols-6 w-[25%] mx-auto my-10">
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
+            <BotaoPagina />
         </div>
     )
 }
