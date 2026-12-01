@@ -2,12 +2,21 @@ import { useState } from "react";
 import { LuShoppingCart } from "react-icons/lu";
 import { FaRegUser } from "react-icons/fa";
 import { TiThMenu } from "react-icons/ti";
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import { contaAtual } from "./TelaLogin";
 import { MdAddBox } from "react-icons/md";
 
 export function Header() {
   const [menuAberto, setMenuAberto] = useState(false);
+  const [conta, setConta] = useState(contaAtual());
+  const navigate = useNavigate();
+
+  function deslogar() {
+    localStorage.removeItem("conta");
+    setConta(null);
+    setMenuAberto(false);
+    navigate("/");
+  }
 
   return (
     <header className="bg-azul-foot flex items-center justify-between px-4 py-4 md:grid md:grid-cols-3">
@@ -16,7 +25,7 @@ export function Header() {
       </Link>
 
       <div className="flex items-center gap-5 md:contents">
-        <IconesHeader />
+        <IconesHeader conta={conta} setMenuAberto={setMenuAberto} />
 
         <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10">
           <TiThMenu size="1.8rem" />
@@ -62,37 +71,51 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="grid grid-cols-2">
-          <Link to="/cadastro" onClick={() => setMenuAberto(false)} className="font-nunito bg-[#b9a8f5] py-4 text-center">cadastrar-se</Link>
-          <Link to="/login" onClick={() => setMenuAberto(false)} className="font-nunito bg-[#76e5bc] py-4 text-center">entrar</Link>
-        </div>
+        {conta == null ? (
+          <div className="grid grid-cols-2">
+            <Link to="/cadastro" onClick={() => setMenuAberto(false)}
+              className="font-nunito bg-[#b9a8f5] py-4 text-center">
+              cadastrar-se
+            </Link>
+
+            <Link to="/login" onClick={() => setMenuAberto(false)}
+              className="font-nunito bg-[#76e5bc] py-4 text-center">
+              entrar
+            </Link>
+          </div>
+        ) : (
+          <button onClick={deslogar}
+            className="font-nunito bg-[#f5a8b0] py-4 text-center w-full cursor-pointer">
+            sair da conta
+          </button>
+        )}
       </aside>
     </header>
   );
 }
 
-function IconesHeader({ setMenuAberto }) {
-  const conta = contaAtual();
+function IconesHeader({ conta, setMenuAberto }) {
 
   if (conta == "admin") {
     return (
       <Link to="/inclusao" onClick={() => setMenuAberto(false)} className="flex items-center gap-5 md:gap-3 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10 font-nunito text-white text-lg">
-        <MdAddBox size="1.8rem"/>
+        <MdAddBox size="1.8rem" />
         <p className="font-nunito hidden md:block">Cadastrar Produto</p>
       </Link>
     )
   } else {
     return (
       <div className="flex items-center gap-5 md:gap-10 md:col-start-3 md:row-start-1 md:justify-self-end md:mx-10">
-                    <Link to="/carrinho" className="text-white flex items-center gap-3 p-2">
-              <LuShoppingCart size="1.8rem"/>
-              <p className="font-nunito hidden md:block">Carrinho de Compras</p>
-            </Link>
-
         <button className="text-white flex items-center gap-3 p-2">
+          <FaRegUser size="1.8rem" />
+          <p className="font-nunito hidden md:block">Meu Perfil</p>
+        </button>
+
+        <Link to="/carrinho" className="text-white flex items-center gap-3 p-2">
           <LuShoppingCart size="1.8rem" />
           <p className="font-nunito hidden md:block">Carrinho de Compras</p>
-        </button>
+        </Link>
+
       </div>
     )
   }

@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useNavigate } from "react-router-dom"
 import { useForm } from "react-hook-form"
 
 export function contaAtual() {
@@ -19,7 +19,7 @@ export function TelaLogin() {
 }
 
 function TelaLoginPC() {
-    const [conta, setConta] = useState(null)
+    const navigate = useNavigate()
     const { register, handleSubmit, reset, setFocus } = useForm()
 
     function logar (data) {
@@ -31,6 +31,8 @@ function TelaLoginPC() {
         } else {
             localStorage.setItem("conta", "cliente")
         }
+
+        navigate("/")
     }    
     
 
@@ -48,6 +50,7 @@ function TelaLoginPC() {
 }
 
 function TelaLoginMobile() {
+    const navigate = useNavigate()
     const { register, handleSubmit, reset, setFocus } = useForm()
 
     function logar (data) {
@@ -59,6 +62,8 @@ function TelaLoginMobile() {
         } else {
             localStorage.setItem("conta", "cliente")
         }
+
+        navigate("/")
     }    
 
     return (
