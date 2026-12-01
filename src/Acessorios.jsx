@@ -10,7 +10,7 @@ function Acessorios() {
     <>
       <Header />
       <main className='bg-fundo md:px-[12%]'>
-        <Produtos />
+        <Produtos categoria="Acessórios" />
       </main>
       <Footer />
     </>

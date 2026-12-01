@@ -10,7 +10,7 @@ function Moletons() {
     <>
       <Header />
       <main className='bg-fundo px-[5%] md:px-[12%]'>
-        <Produtos />
+        <Produtos categoria="Moletons" />
       </main>
       <Footer />
     </>

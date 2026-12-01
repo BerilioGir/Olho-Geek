@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { CardProduto } from "./CardProduto";
 import { API_URL } from "../Api";
 
-export function Produtos() {
+export function Produtos({ categoria }) {
     const [produtos, setProdutos] = useState([]);
     const [erro, setErro] = useState(false);
 
@@ -13,6 +13,10 @@ export function Produtos() {
             .catch(() => setErro(true));
     }, []);
 
+    const produtosFiltrados = categoria
+    ? produtos.filter(produto => produto.categoria === categoria)
+    : produtos
+
     return (
         <div>
             {erro && (
@@ -22,17 +26,17 @@ export function Produtos() {
             )}
 
             <div className="block md:hidden">
-                <ProdutosMobile produtos={produtos} />
+                <ProdutosMobile produtos={produtosFiltrados} categoria={categoria} />
             </div>
 
             <div className="hidden md:block">
-                <ProdutosPC produtos={produtos} />
+                <ProdutosPC produtos={produtosFiltrados} categoria={categoria} />
             </div>
         </div>
     )
 }
 
-function ProdutosMobile({ produtos }) {
+function ProdutosMobile({ produtos, categoria }) {
     const [pagina, setPagina] = useState(1)
     const produtosPorPagina = 6
 
@@ -45,7 +49,7 @@ function ProdutosMobile({ produtos }) {
 
     return (
         <div className="flex flex-col gap-10 items-center py-12">
-            <h1 className="text-[2rem] font-nunito text-white font-bold">Todos os Produtos</h1>
+            <h1 className="text-[2rem] font-nunito text-white font-bold">{categoria || "Todos os Produtos"}</h1>
 
             <GridProdutosMobile produtos={produtosPagina} />
             <SeletorPagina
@@ -94,7 +98,7 @@ function SeletorPagina({ pagina, setPagina, totalPaginas }) {
     )
 }
 
-function ProdutosPC({ produtos }) {
+function ProdutosPC({ produtos, categoria }) {
     const [pagina, setPagina] = useState(1)
     const produtosPorPagina = 16
 
@@ -108,7 +112,7 @@ function ProdutosPC({ produtos }) {
     return (
         <div className="py-20 flex flex-col gap-9">
             <div className="flex items-center justify-between">
-                <h1 className="text-[2rem] font-nunito text-white font-bold">Todos os Produtos</h1>
+                <h1 className="text-[2rem] font-nunito text-white font-bold">{categoria || "Todos os Produtos"}</h1>
                 <select name="" id="" className="font-nunito text-2xl text-white border-2 rounded-[0.5625rem] border-lilas px-2">
                     <option value="">Filtrar</option>
                 </select>
@@ -126,7 +130,7 @@ function ProdutosPC({ produtos }) {
 
 function GridProdutosPC({ produtos }) {
     return (
-        <div className="grid grid-cols-[repeat(4,max-content)] gap-y-20 justify-between">
+        <div className="grid grid-cols-[repeat(4,16.5rem)] gap-y-20 justify-between w-full">
             {produtos.map((produto) => (
                 <CardProduto key={produto.id} produto={produto} />
             ))}

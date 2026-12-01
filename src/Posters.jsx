@@ -10,7 +10,7 @@ function Posters() {
     <>
       <Header />
       <main className='bg-fundo px-[5%] md:px-[12%]'>
-        <Produtos />
+        <Produtos categoria="Posters" />
       </main>
       <Footer />
     </>
