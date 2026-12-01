@@ -33,11 +33,26 @@ export function Produtos() {
 }
 
 function ProdutosMobile({ produtos }) {
+    const [pagina, setPagina] = useState(1)
+    const produtosPorPagina = 6
+
+    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+
+    const inicio = (pagina - 1) * produtosPorPagina
+    const fim = inicio + produtosPorPagina
+
+    const produtosPagina = produtos.slice(inicio, fim)
+
     return (
         <div className="flex flex-col gap-10 items-center py-12">
             <h1 className="text-[2rem] font-nunito text-white font-bold">Todos os Produtos</h1>
-            <GridProdutosMobile produtos={produtos} />
-            <SeletorPaginaMobile/>
+
+            <GridProdutosMobile produtos={produtosPagina} />
+            <SeletorPagina
+                pagina={pagina}
+                setPagina={setPagina}
+                totalPaginas={totalPaginas}
+            />
         </div>
     )
 }
@@ -52,20 +67,44 @@ function GridProdutosMobile({ produtos }) {
     )
 }
 
-function SeletorPaginaMobile() {
+function SeletorPagina({ pagina, setPagina, totalPaginas }) {
+    if (totalPaginas === 0) {
+        return null
+    }
+
+    const paginas = [1]
+
+    const inicio = Math.max(2, Math.min(pagina - 2, totalPaginas - 4))
+
+    for (let i = inicio; i <= totalPaginas && paginas.length < 6; i++) {
+        paginas.push(i)
+    }
+
     return (
-        <div className="grid grid-cols-[repeat(6,max-content)] justify-between w-[75%] mx-auto my-8">
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
+        <div className="flex flex-wrap justify-center gap-2 w-full mx-auto my-8 md:my-10">
+            {paginas.map(numero => (
+                <BotaoPagina
+                    key={numero}
+                    numero={numero}
+                    pagina={pagina}
+                    setPagina={setPagina}
+                />
+            ))}
         </div>
     )
 }
 
 function ProdutosPC({ produtos }) {
+    const [pagina, setPagina] = useState(1)
+    const produtosPorPagina = 16
+
+    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+
+    const inicio = (pagina - 1) * produtosPorPagina
+    const fim = inicio + produtosPorPagina
+
+    const produtosPagina = produtos.slice(inicio, fim)
+
     return (
         <div className="py-20 flex flex-col gap-9">
             <div className="flex items-center justify-between">
@@ -74,8 +113,13 @@ function ProdutosPC({ produtos }) {
                     <option value="">Filtrar</option>
                 </select>
             </div>
-            <GridProdutosPC produtos={produtos} />
-            <SeletorPaginaPC/>
+
+            <GridProdutosPC produtos={produtosPagina} />
+            <SeletorPagina
+                pagina={pagina}
+                setPagina={setPagina}
+                totalPaginas={totalPaginas}
+            />
         </div>
     )
 }
@@ -90,21 +134,14 @@ function GridProdutosPC({ produtos }) {
     )
 }
 
-function SeletorPaginaPC() {
+function BotaoPagina({ numero, pagina, setPagina }) {
     return (
-        <div className="grid grid-cols-6 w-[25%] mx-auto my-10">
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-            <BotaoPagina/>
-        </div>
-    )
-}
-
-function BotaoPagina() {
-    return (
-        <button className="w-10 h-10 border-2 border-white rounded-[0.3125rem] font-nunito font-black text-xl text-white">1</button>
+        <button
+            onClick={() => setPagina(numero)}
+            className={`w-10 h-10 border-2 border-white rounded-[0.3125rem] font-nunito font-black text-xl cursor-pointer
+                ${pagina === numero ? "bg-lilas text-black" : "text-white"}`}
+        >
+            {numero}
+        </button>
     )
 }
