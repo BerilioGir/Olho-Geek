@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useForm } from "react-hook-form";
 import { Link, useParams } from "react-router-dom";
 import { API_URL } from "../Api";
 import { ComentarioProduto } from "./ComentarioProduto";
@@ -6,20 +7,43 @@ import { adicionarAoCarrinho } from "../Carrinho";
 
 const TAMANHOS = ["P", "M", "G", "GG", "XGG"];
 
+const CORES = {
+  Vermelho: "bg-red-600",
+  Amarelo: "bg-yellow-400",
+  Roxo: "bg-purple-800",
+  Marrom: "bg-amber-900",
+  Branco: "bg-white",
+  Preto: "bg-black",
+  Cinza: "bg-gray-500",
+  Azul: "bg-blue-600",
+  Verde: "bg-green-600"
+}
+
+
 const formatar = (valor) =>
   valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 
 export function InfoProduto() {
   const { id } = useParams();
   const [produto, setProduto] = useState(null);
-  const [tamanho, setTamanho] = useState("M");
-  const [quantidade, setQuantidade] = useState(1);
+  const [tamanho, setTamanho] = useState("");
+  const [cor, setCor] = useState("");
+  const { watch, setValue } = useForm({
+    defaultValues: {
+      quantidade: 1
+    }
+  });
+  const quantidade = watch("quantidade");
   const [adicionado, setAdicionado] = useState(false);
 
   useEffect(() => {
     fetch(`${API_URL}/produtos/${id}`)
       .then((r) => r.json())
-      .then(setProduto)
+      .then((dados) => {
+        setProduto(dados);
+        setTamanho(dados.tamanhos?.[0] || "");
+        setCor(dados.cores?.[0] || "");
+      })
       .catch(() => setProduto(null));
   }, [id]);
 
@@ -36,9 +60,11 @@ export function InfoProduto() {
     produto,
     tamanho,
     setTamanho,
+    cor,
+    setCor,
     quantidade,
     setQuantidade: (valor) => {
-      setQuantidade(valor);
+      setValue("quantidade", valor);
       setAdicionado(false);
     },
     adicionado,
@@ -94,28 +120,37 @@ function AvisoAdicionado({ visivel, className = "" }) {
   );
 }
 
-function DetalhesProdutoMobile({ produto, tamanho, setTamanho, quantidade, setQuantidade, adicionado, onAdicionar }) {
+function DetalhesProdutoMobile({ produto, tamanho, setTamanho, cor, setCor, quantidade, setQuantidade, adicionado, onAdicionar }) {
+  const precoTotal = produto.preco * quantidade;
+
   return (
     <div className="text-white w-full flex flex-col gap-3">
       <div className="flex flex-col gap-2">
         <h2 className='font-inter text-[0.875rem]'>{produto.nome}</h2>
         <div className="flex flex-col">
-          <h3 className='font-bold font-inter'>{formatar(produto.preco)}</h3>
-          <p className='text-[0.625rem] font-inter'>ou até <span className='font-bold'>4x de {formatar(produto.preco / 4)}</span> sem juros</p>
+          <h3 className='font-bold font-inter'>{formatar(precoTotal)}</h3>
+          <p className='text-[0.625rem] font-inter'>ou até <span className='font-bold'>4x de {formatar(precoTotal / 4)}</span> sem juros</p>
+        </div>
+        <div>
+          <p className="font-inter text-[0.625rem]">{produto.genero}</p>
+          <h3 className="font-inter text-xs font-bold">{produto.referencia}</h3>
         </div>
       </div>
 
       <form className="flex flex-col gap-3" onSubmit={onAdicionar}>
         <div className="flex flex-col">
           <h3 className="text-xs font-inter">Cor:</h3>
-          <div className="flex w-full justify-between items-center">
-            <button type="button" className="bg-red-600 rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-yellow-400 rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-purple-800 rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-amber-900 rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-white rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-black rounded-full border border-black w-4 h-4"></button>
-            <button type="button" className="bg-gray-500 rounded-full border border-black w-4 h-4"></button>
+          <div className="flex w-full gap-2 flex-wrap items-center">
+            {(produto.cores || []).map(c => (
+              <button
+                key={c}
+                type="button"
+                title={c}
+                onClick={() => setCor(c)}
+                className={`${CORES[c]} rounded-full border border-black w-4 h-4 cursor-pointer
+            ${cor === c ? "ring-2 ring-lilas ring-offset-2 ring-offset-fundo" : ""}`}
+              />
+            ))}
           </div>
         </div>
 
@@ -128,7 +163,14 @@ function DetalhesProdutoMobile({ produto, tamanho, setTamanho, quantidade, setQu
             className="text-center font-inter text-white w-[90%] rounded-full border border-lilas"
           >
             {TAMANHOS.map((t) => (
-              <option key={t} value={t} className="bg-fundo">{t}</option>
+              <option
+                key={t}
+                value={t}
+                disabled={!(produto.tamanhos || []).includes(t)}
+                className="bg-fundo disabled:text-gray-500"
+              >
+                {t}
+              </option>
             ))}
           </select>
         </div>
@@ -154,28 +196,37 @@ function DetalhesProdutoMobile({ produto, tamanho, setTamanho, quantidade, setQu
   )
 }
 
-function DetalhesProdutoPC({ produto, tamanho, setTamanho, quantidade, setQuantidade, adicionado, onAdicionar }) {
+function DetalhesProdutoPC({ produto, tamanho, setTamanho, cor, setCor, quantidade, setQuantidade, adicionado, onAdicionar }) {
+  const precoTotal = produto.preco * quantidade;
+
   return (
     <div className="text-white w-full flex flex-col gap-28">
       <div>
         <h2 className='font-inter text-[2rem]'>{produto.nome}</h2>
         <div className="flex items-end gap-2">
-          <h3 className='text-4xl font-inter'>{formatar(produto.preco)}</h3>
-          <p className='text-xl font-inter'>ou até <span className='font-bold'>4x de {formatar(produto.preco / 4)}</span> sem juros</p>
+          <h3 className='text-4xl font-inter'>{formatar(precoTotal)}</h3>
+          <p className='text-xl font-inter'>ou até <span className='font-bold'>4x de {formatar(precoTotal / 4)}</span> sem juros</p>
+        </div>
+        <div className="mt-3">
+          <p className="font-inter text-base">{produto.genero}</p>
+          <h3 className="font-inter text-2xl font-bold">{produto.referencia}</h3>
         </div>
       </div>
 
       <form className="flex flex-col gap-12" onSubmit={onAdicionar}>
         <div className="flex justify-between items-center border-b-2 border-white pb-2">
           <h3 className="text-2xl font-inter">Cor:</h3>
-          <div className="flex w-86 justify-between items-center">
-            <button type="button" className="bg-red-600 rounded-full border border-black w-8 h-8"></button>
-            <button type="button" className="bg-yellow-400 rounded-full border border-black w-8 h-8"></button>
-            <button type="button" className="bg-purple-800 rounded-full border border-black w-8 h-8"></button>
-            <button type="button" className="bg-amber-900 rounded-full border border-black w-8 h-8"></button>
-            <button type="button" className="bg-white rounded-full w-8 border border-black h-8"></button>
-            <button type="button" className="bg-black rounded-full w-8 border border-black h-8"></button>
-            <button type="button" className="bg-gray-500 rounded-full border border-black w-8 h-8"></button>
+          <div className="flex w-86 justify-end gap-4 flex-wrap items-center">
+            {(produto.cores || []).map(c => (
+              <button
+                key={c}
+                type="button"
+                title={c}
+                onClick={() => setCor(c)}
+                className={`${CORES[c]} rounded-full border border-black w-8 h-8 cursor-pointer
+            ${cor === c ? "ring-2 ring-lilas ring-offset-2 ring-offset-fundo" : ""}`}
+              />
+            ))}
           </div>
         </div>
 
@@ -187,7 +238,11 @@ function DetalhesProdutoPC({ produto, tamanho, setTamanho, quantidade, setQuanti
                 key={t}
                 type="button"
                 onClick={() => setTamanho(t)}
-                className={`font-nunito text-center px-3 rounded-[0.3125rem] cursor-pointer ${tamanho === t ? "bg-lilas font-bold" : ""}`}
+                disabled={!(produto.tamanhos || []).includes(t)}
+                className={`font-nunito text-center px-3 rounded-[0.3125rem]
+             ${tamanho === t ? "bg-lilas font-bold" : ""}
+             disabled:text-gray-500 disabled:cursor-not-allowed
+             enabled:cursor-pointer`}
               >
                 {t}
               </button>

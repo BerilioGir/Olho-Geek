@@ -14,8 +14,8 @@ export function Produtos({ categoria }) {
     }, []);
 
     const produtosFiltrados = categoria
-    ? produtos.filter(produto => produto.categoria === categoria)
-    : produtos
+        ? produtos.filter(produto => produto.categoria === categoria)
+        : produtos
 
     return (
         <div>
@@ -38,20 +38,46 @@ export function Produtos({ categoria }) {
 
 function ProdutosMobile({ produtos, categoria }) {
     const [pagina, setPagina] = useState(1)
+    const [genero, setGenero] = useState("")
     const produtosPorPagina = 6
 
-    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+    const produtosFiltrados = genero
+        ? produtos.filter(produto => produto.genero === genero)
+        : produtos
+
+    const totalPaginas = Math.ceil(produtosFiltrados.length / produtosPorPagina)
 
     const inicio = (pagina - 1) * produtosPorPagina
     const fim = inicio + produtosPorPagina
 
-    const produtosPagina = produtos.slice(inicio, fim)
+    const produtosPagina = produtosFiltrados.slice(inicio, fim)
 
     return (
         <div className="flex flex-col gap-10 items-center py-12">
             <h1 className="text-[2rem] font-nunito text-white font-bold">{categoria || "Todos os Produtos"}</h1>
+            <select
+                value={genero}
+                onChange={(e) => {
+                    setGenero(e.target.value)
+                    setPagina(1)
+                }}
+                className="font-nunito text-lg text-white border-2 rounded-[0.5625rem] border-lilas px-3 py-1 w-66"
+            >
+                <option value="" className="bg-fundo">Todos os gêneros</option>
+                <option value="Música" className="bg-fundo">Música</option>
+                <option value="Séries" className="bg-fundo">Séries</option>
+                <option value="Filmes" className="bg-fundo">Filmes</option>
+                <option value="Animes" className="bg-fundo">Animes</option>
+                <option value="Livros" className="bg-fundo">Livros</option>
+            </select>
 
-            <GridProdutosMobile produtos={produtosPagina} />
+            {produtosFiltrados.length > 0 ? (
+                <GridProdutosMobile produtos={produtosPagina} />
+            ) : (
+                <p className="text-white text-center font-nunito">
+                    Nenhum produto encontrado.
+                </p>
+            )}
             <SeletorPagina
                 pagina={pagina}
                 setPagina={setPagina}
@@ -100,26 +126,49 @@ function SeletorPagina({ pagina, setPagina, totalPaginas }) {
 
 function ProdutosPC({ produtos, categoria }) {
     const [pagina, setPagina] = useState(1)
+    const [genero, setGenero] = useState("")
     const produtosPorPagina = 16
 
-    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+    const produtosFiltrados = genero
+        ? produtos.filter(produto => produto.genero === genero)
+        : produtos
+
+    const totalPaginas = Math.ceil(produtosFiltrados.length / produtosPorPagina)
 
     const inicio = (pagina - 1) * produtosPorPagina
     const fim = inicio + produtosPorPagina
 
-    const produtosPagina = produtos.slice(inicio, fim)
+    const produtosPagina = produtosFiltrados.slice(inicio, fim)
 
     return (
         <div className="py-20 flex flex-col gap-9">
             <div className="flex items-center justify-between">
                 <h1 className="text-[2rem] font-nunito text-white font-bold">{categoria || "Todos os Produtos"}</h1>
-                <select name="" id="" className="font-nunito text-2xl text-white border-2 rounded-[0.5625rem] border-lilas px-2">
-                    <option value="">Filtrar</option>
+                <select
+                    value={genero}
+                    onChange={(e) => {
+                        setGenero(e.target.value)
+                        setPagina(1)
+                    }}
+                    className="font-nunito text-2xl text-white border-2 rounded-[0.5625rem] border-lilas px-2 cursor-pointer"
+                >
+                    <option value="" className="bg-fundo">Todos os gêneros</option>
+                    <option value="Música" className="bg-fundo">Música</option>
+                    <option value="Séries" className="bg-fundo">Séries</option>
+                    <option value="Filmes" className="bg-fundo">Filmes</option>
+                    <option value="Animes" className="bg-fundo">Animes</option>
+                    <option value="Livros" className="bg-fundo">Livros</option>
                 </select>
             </div>
 
-            <GridProdutosPC produtos={produtosPagina} />
-            <SeletorPagina
+            {produtosFiltrados.length > 0 ? (
+                <GridProdutosPC produtos={produtosPagina} />
+            ) : (
+                <p className="text-white text-center font-nunito text-xl">
+                    Nenhum produto encontrado.
+                </p>
+            )}
+            < SeletorPagina
                 pagina={pagina}
                 setPagina={setPagina}
                 totalPaginas={totalPaginas}
