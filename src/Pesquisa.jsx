@@ -6,10 +6,15 @@ import { CardProduto } from "./components/CardProduto"
 import { API_URL } from "./Api"
 
 function Pesquisa() {
-    const { register, handleSubmit } = useForm()
+    const { register, watch } = useForm({
+        defaultValues: {
+            pesquisa: ""
+        }
+    })
     const [produtos, setProdutos] = useState([])
+    const pesquisa = watch("pesquisa").trim().toUpperCase()
 
-    async function pesquisaProdutos(data) {
+    async function pesquisaProdutos() {
         try {
             const resposta = await fetch(`${API_URL}/produtos`)
 
@@ -19,22 +24,26 @@ function Pesquisa() {
 
             const dados = await resposta.json()
 
-            const pesquisa = data.pesquisa.toUpperCase()
-
-            const dadosFiltrados = dados.filter(produto => (
-                produto.nome.toUpperCase().includes(pesquisa) ||
-                produto.categoria.toUpperCase().includes(pesquisa) ||
-                produto.descricao.toUpperCase().includes(pesquisa)
-            ))
-
-            setProdutos(dadosFiltrados)
+            setProdutos(dados)
 
         } catch (erro) {
             console.log("Erro: ", erro.message)
         }
     }
 
-    const listaProdutos = produtos.map(produto => (
+    useEffect(() => {
+        pesquisaProdutos()
+    }, [])
+
+    const produtosFiltrados = pesquisa === "" ? [] : produtos.filter(produto => (
+        produto.nome.toUpperCase().includes(pesquisa) ||
+        produto.categoria.toUpperCase().includes(pesquisa) ||
+        produto.descricao.toUpperCase().includes(pesquisa) ||
+        (produto.genero || "").toUpperCase().includes(pesquisa) ||
+        (produto.referencia || "").toUpperCase().includes(pesquisa)
+    ))
+
+    const listaProdutos = produtosFiltrados.map(produto => (
         <CardProduto key={produto.id} produto={produto} />
     ))
 
@@ -48,26 +57,16 @@ function Pesquisa() {
                     Pesquisar Produtos
                 </h1>
 
-                <form
-                    onSubmit={handleSubmit(pesquisaProdutos)}
-                    className="flex flex-col md:flex-row gap-3 mb-12"
-                >
+                <div className="flex flex-col md:flex-row gap-3 mb-12">
                     <input
                         type="text"
-                        placeholder="Digite o nome, categoria ou descrição..."
-                        className="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-4 focus:ring-violet-200"
-                        required
+                        placeholder="Pesquisar produtos..."
+                        className="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-4 focus:ring-violet-200 text-white font-nunito"
                         {...register("pesquisa")}
                     />
+                </div>
 
-                    <input
-                        type="submit"
-                        value="Pesquisar"
-                        className="p-3 text-white font-bold cursor-pointer rounded-lg bg-violet-700 hover:bg-violet-800"
-                    />
-                </form>
-
-                {produtos.length === 0 ? (
+                {pesquisa === "" ? null : produtosFiltrados.length === 0 ? (
                     <p className="text-white font-nunito text-center">
                         Nenhum produto encontrado.
                     </p>
