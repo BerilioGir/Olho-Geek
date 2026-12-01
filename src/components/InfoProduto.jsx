@@ -7,6 +7,11 @@ import { adicionarAoCarrinho } from "../Carrinho";
 
 const TAMANHOS = ["P", "M", "G", "GG", "XGG"];
 
+function possuiTamanho(produto) {
+  return produto.categoria !== "Posters" &&
+    produto.categoria !== "Acessórios"
+}
+
 const CORES = {
   Vermelho: "bg-red-600",
   Amarelo: "bg-yellow-400",
@@ -51,7 +56,7 @@ export function InfoProduto() {
 
   function adicionar(e) {
     e.preventDefault();
-    adicionarAoCarrinho(produto, tamanho, quantidade);
+    adicionarAoCarrinho(produto, possuiTamanho(produto) ? tamanho : "", quantidade);
     setAdicionado(true);
   }
 
@@ -91,7 +96,7 @@ function InfoProdutoMobile({ produto, compra }) {
         <img src={produto.imagem || null} alt="Imagem do Produto" className="h-57 aspect-65/76 rounded-[0.3125rem] bg-white" />
         <DetalhesProdutoMobile {...compra} />
       </div>
-      <EspecificacoesMobile />
+      {possuiTamanho(produto) && <EspecificacoesMobile />}
       <ComentarioProduto produto={produto} />
     </div>
   )
@@ -104,7 +109,7 @@ function InfoProdutoPC({ produto, compra }) {
         <img src={produto.imagem || null} alt="Imagem do Produto" className="h-175 aspect-6/7 rounded-[0.3125rem] bg-white" />
         <DetalhesProdutoPC {...compra} />
       </div>
-      <EspecificacoesPC />
+      {possuiTamanho(produto) && <EspecificacoesPC />}
       <ComentarioProduto produto={produto} />
     </div>
   )
@@ -154,26 +159,28 @@ function DetalhesProdutoMobile({ produto, tamanho, setTamanho, cor, setCor, quan
           </div>
         </div>
 
-        <div className="flex justify-between items-center gap-1">
-          <label htmlFor="tamanho-mobile" className="text-xs font-inter">Tamanho:</label>
-          <select
-            id="tamanho-mobile"
-            value={tamanho}
-            onChange={(e) => setTamanho(e.target.value)}
-            className="text-center font-inter text-white w-[90%] rounded-full border border-lilas"
-          >
-            {TAMANHOS.map((t) => (
-              <option
-                key={t}
-                value={t}
-                disabled={!(produto.tamanhos || []).includes(t)}
-                className="bg-fundo disabled:text-gray-500"
-              >
-                {t}
-              </option>
-            ))}
-          </select>
-        </div>
+        {possuiTamanho(produto) && (
+          <div className="flex justify-between items-center gap-1">
+            <label htmlFor="tamanho-mobile" className="text-xs font-inter">Tamanho:</label>
+            <select
+              id="tamanho-mobile"
+              value={tamanho}
+              onChange={(e) => setTamanho(e.target.value)}
+              className="text-center font-inter text-white w-[90%] rounded-full border border-lilas"
+            >
+              {TAMANHOS.map((t) => (
+                <option
+                  key={t}
+                  value={t}
+                  disabled={!(produto.tamanhos || []).includes(t)}
+                  className="bg-fundo disabled:text-gray-500"
+                >
+                  {t}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
 
         <div className="flex justify-between items-center gap-1">
           <label htmlFor="quantidade-mobile" className="text-xs font-inter">Quantidade:</label>
@@ -230,25 +237,27 @@ function DetalhesProdutoPC({ produto, tamanho, setTamanho, cor, setCor, quantida
           </div>
         </div>
 
-        <div className="flex justify-between items-center border-b-2 border-white pb-2">
-          <h3 className="text-2xl font-inter">Tamanho:</h3>
-          <div className="flex w-86 justify-between items-center">
-            {TAMANHOS.map((t) => (
-              <button
-                key={t}
-                type="button"
-                onClick={() => setTamanho(t)}
-                disabled={!(produto.tamanhos || []).includes(t)}
-                className={`font-nunito text-center px-3 rounded-[0.3125rem]
+        {possuiTamanho(produto) && (
+          <div className="flex justify-between items-center border-b-2 border-white pb-2">
+            <h3 className="text-2xl font-inter">Tamanho:</h3>
+            <div className="flex w-86 justify-between items-center">
+              {TAMANHOS.map((t) => (
+                <button
+                  key={t}
+                  type="button"
+                  onClick={() => setTamanho(t)}
+                  disabled={!(produto.tamanhos || []).includes(t)}
+                  className={`font-nunito text-center px-3 rounded-[0.3125rem]
              ${tamanho === t ? "bg-lilas font-bold" : ""}
              disabled:text-gray-500 disabled:cursor-not-allowed
              enabled:cursor-pointer`}
-              >
-                {t}
-              </button>
-            ))}
+                >
+                  {t}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className="flex gap-20 items-center">
           <label htmlFor="quantidade-pc" className="text-2xl font-inter">Quantidade:</label>
