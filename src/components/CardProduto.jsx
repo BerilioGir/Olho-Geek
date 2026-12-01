@@ -21,9 +21,9 @@ export function CardProduto({ produto }) {
                     </div>
                 </div>
             </div>
-            <div className="flex flex-col items-start">
+            <div className="flex flex-col items-start flex-1">
                 <h4 className="text-white font-nunito w-40">{produto.nome}</h4>
-                <p className="text-right text-white font-nunito font-extrabold text-2xl ">{produto.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</p>
+                <p className="text-right text-white font-nunito font-extrabold text-2xl mt-auto">{produto.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })}</p>
             </div>
         </div>
     )

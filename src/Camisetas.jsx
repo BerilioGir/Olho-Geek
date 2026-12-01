@@ -10,7 +10,7 @@ function Camisetas() {
     <>
       <Header />
       <main className='bg-fundo px-[5%] md:px-[12%]'>
-        <Produtos />
+        <Produtos categoria="Camisetas" />
       </main>
       <Footer />
     </>
