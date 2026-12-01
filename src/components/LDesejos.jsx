@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { CardProduto, consultarFavoritos } from "./CardProduto";
 import { API_URL } from "../Api";
+import { SeletorPagina } from "./Produtos";
 
 export function LDesejos() {
     const [produtos, setProdutos] = useState([]);
@@ -50,17 +51,37 @@ export function LDesejos() {
 }
 
 function ProdutosMobile({ produtos }) {
+    const [pagina, setPagina] = useState(1)
+    const produtosPorPagina = 6
+
+    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+
+    const inicio = (pagina - 1) * produtosPorPagina
+    const fim = inicio + produtosPorPagina
+
+    const produtosPagina = produtos.slice(inicio, fim)
+
+    useEffect(() => {
+        if (pagina > totalPaginas) {
+            setPagina(Math.max(1, totalPaginas))
+        }
+    }, [pagina, totalPaginas])
+
     return (
         <div className="flex flex-col gap-10 items-center py-12">
             <h1 className="text-[2rem] font-nunito text-white font-bold">Lista de Desejos</h1>
             {produtos.length > 0 ? (
-                <GridProdutosMobile produtos={produtos} />
+                <GridProdutosMobile produtos={produtosPagina} />
             ) : (
                 <p className="text-white text-center font-nunito">
                     Sua lista de desejos está vazia.
                 </p>
             )}
-            <SeletorPaginaMobile />
+            <SeletorPagina
+                pagina={pagina}
+                setPagina={setPagina}
+                totalPaginas={totalPaginas}
+            />
         </div>
     )
 }
@@ -75,20 +96,25 @@ function GridProdutosMobile({ produtos }) {
     )
 }
 
-function SeletorPaginaMobile() {
-    return (
-        <div className="grid grid-cols-[repeat(6,max-content)] justify-between w-[75%] mx-auto my-8">
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-        </div>
-    )
-}
+
 
 function ProdutosPC({ produtos }) {
+    const [pagina, setPagina] = useState(1)
+    const produtosPorPagina = 16
+
+    const totalPaginas = Math.ceil(produtos.length / produtosPorPagina)
+
+    const inicio = (pagina - 1) * produtosPorPagina
+    const fim = inicio + produtosPorPagina
+
+    const produtosPagina = produtos.slice(inicio, fim)
+
+    useEffect(() => {
+        if (pagina > totalPaginas) {
+            setPagina(Math.max(1, totalPaginas))
+        }
+    }, [pagina, totalPaginas])
+
     return (
         <div className="py-20 flex flex-col gap-9">
             <div className="flex items-center justify-between">
@@ -98,20 +124,24 @@ function ProdutosPC({ produtos }) {
                 </select>
             </div>
             {produtos.length > 0 ? (
-                <GridProdutosPC produtos={produtos} />
+                <GridProdutosPC produtos={produtosPagina} />
             ) : (
                 <p className="text-white text-center font-nunito">
                     Sua lista de desejos está vazia.
                 </p>
             )}
-            <SeletorPaginaPC />
+            <SeletorPagina
+                pagina={pagina}
+                setPagina={setPagina}
+                totalPaginas={totalPaginas}
+            />
         </div>
     )
 }
 
 function GridProdutosPC({ produtos }) {
     return (
-        <div className="grid grid-cols-[repeat(4,max-content)] gap-y-20 justify-between">
+        <div className="grid grid-cols-[repeat(4,16.5rem)] gap-y-20 justify-between w-full">
             {produtos.map((produto) => (
                 <CardProduto key={produto.id} produto={produto} />
             ))}
@@ -119,21 +149,3 @@ function GridProdutosPC({ produtos }) {
     )
 }
 
-function SeletorPaginaPC() {
-    return (
-        <div className="grid grid-cols-6 w-[25%] mx-auto my-10">
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-            <BotaoPagina />
-        </div>
-    )
-}
-
-function BotaoPagina() {
-    return (
-        <button className="w-10 h-10 border-2 border-white rounded-[0.3125rem] font-nunito font-black text-xl text-white">1</button>
-    )
-}

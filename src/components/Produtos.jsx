@@ -115,7 +115,7 @@ function GridProdutosMobile({ produtos }) {
     )
 }
 
-function SeletorPagina({ pagina, setPagina, totalPaginas }) {
+export function SeletorPagina({ pagina, setPagina, totalPaginas }) {
     if (totalPaginas === 0) {
         return null
     }

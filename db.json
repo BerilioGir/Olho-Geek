@@ -17,7 +17,7 @@
       ],
       "genero": "Animes",
       "referencia": "Naruto",
-      "destaque": true
+      "destaque": false
     },
     {
       "id": 10,
@@ -122,7 +122,7 @@
       ],
       "genero": "Animes",
       "referencia": "Naruto, One Piece e Dragon Ball",
-      "destaque": true
+      "destaque": false
     },
     {
       "id": 15,
