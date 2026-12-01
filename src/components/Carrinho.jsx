@@ -70,23 +70,25 @@ function ItemCarrinho({ item }) {
                 </div>
             </div>
 
-            <div className="flex items-start gap-5">
-                <div className="flex flex-col items-center gap-1">
-                    <label htmlFor={`tamanho-${item.chave}`} className="text-xs font-nunito text-white">
-                        Tamanho
-                    </label>
-                    <select
-                        id={`tamanho-${item.chave}`}
-                        value={item.tamanho}
-                        onChange={(e) => atualizarItem(item.chave, { tamanho: e.target.value })}
-                        className="w-20 h-10 rounded-[0.3125rem] bg-gray-300 text-black text-center font-nunito"
-                    >
-                        {TAMANHOS.map((t) => (
-                            <option key={t} value={t}>{t}</option>
-                        ))}
-                    </select>
-                </div>
 
+            <div className="flex items-start gap-5">
+                {item.tamanho !== "" && (
+                    <div className="flex flex-col items-center gap-1">
+                        <label htmlFor={`tamanho-${item.chave}`} className="text-xs font-nunito text-white">
+                            Tamanho
+                        </label>
+                        <select
+                            id={`tamanho-${item.chave}`}
+                            value={item.tamanho}
+                            onChange={(e) => atualizarItem(item.chave, { tamanho: e.target.value })}
+                            className="w-20 h-10 rounded-[0.3125rem] bg-gray-300 text-black text-center font-nunito"
+                        >
+                            {TAMANHOS.map((t) => (
+                                <option key={t} value={t}>{t}</option>
+                            ))}
+                        </select>
+                    </div>
+                )}
                 <div className="flex flex-col items-center gap-1">
                     <label htmlFor={`quantidade-${item.chave}`} className="text-xs font-nunito text-white">
                         Quantidade

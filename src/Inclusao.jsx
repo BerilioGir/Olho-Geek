@@ -4,12 +4,18 @@ import { Footer } from "./components/Footer"
 import { API_URL } from "./Api"
 
 function Inclusao() {
-    const { register, handleSubmit, reset } = useForm({
+    const { register, handleSubmit, reset, watch, formState: { errors } } = useForm({
         defaultValues: {
             cores: [],
             tamanhos: []
         }
     })
+
+    const categoria = watch("categoria")
+
+    const possuiTamanho = categoria === "Camisetas" ||
+        categoria === "Moletons" ||
+        categoria === "Personalizados"
 
     const cores = [
         { nome: "Vermelho", classe: "bg-red-600" },
@@ -35,7 +41,7 @@ function Inclusao() {
                     preco: Number(data.preco),
                     categoria: data.categoria,
                     cores: data.cores,
-                    tamanhos: data.tamanhos,
+                    tamanhos: possuiTamanho ? data.tamanhos : [],
                     genero: data.genero,
                     descricao: data.descricao,
                     imagem: data.imagem,
@@ -103,23 +109,35 @@ function Inclusao() {
                         </div>
                     </div>
 
-                    <div>
-                        <label className={rotulo}>Tamanhos disponíveis:</label>
+                    {possuiTamanho && (
+                        <div>
+                            <label className={rotulo}>Tamanhos disponíveis:</label>
 
-                        <div className="flex flex-wrap gap-4 text-white font-nunito">
-                            {tamanhos.map(tamanho => (
-                                <label key={tamanho} className="flex items-center gap-2">
-                                    <input
-                                        type="checkbox"
-                                        value={tamanho}
-                                        {...register("tamanhos")}
-                                        className="accent-lilas"
-                                    />
-                                    {tamanho}
-                                </label>
-                            ))}
+                            <div className="flex flex-wrap gap-4 text-white font-nunito">
+                                {tamanhos.map(tamanho => (
+                                    <label key={tamanho} className="flex items-center gap-2">
+                                        <input
+                                            type="checkbox"
+                                            value={tamanho}
+                                            {...register("tamanhos", {
+                                                validate: valor => !possuiTamanho ||
+                                                    valor.length > 0 ||
+                                                    "Selecione pelo menos um tamanho."
+                                            })}
+                                            className="accent-lilas"
+                                        />
+                                        {tamanho}
+                                    </label>
+                                ))}
+                            </div>
+
+                            {errors.tamanhos && (
+                                <p className="text-red-400 text-sm mt-2">
+                                    {errors.tamanhos.message}
+                                </p>
+                            )}
                         </div>
-                    </div>
+                    )}
 
                     <div>
                         <label htmlFor="genero" className={rotulo}>Gênero:</label>
