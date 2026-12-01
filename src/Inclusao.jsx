@@ -40,6 +40,7 @@ function Inclusao() {
                     nome: data.nome,
                     preco: Number(data.preco),
                     categoria: data.categoria,
+                    destaque: false,
                     cores: data.cores,
                     tamanhos: possuiTamanho ? data.tamanhos : [],
                     genero: data.genero,

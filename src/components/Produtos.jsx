@@ -13,6 +13,24 @@ export function Produtos({ categoria }) {
             .catch(() => setErro(true));
     }, []);
 
+    useEffect(() => {
+        function atualizar(evento) {
+            const produtoAtualizado = evento.detail
+
+            setProdutos(atuais => atuais.map(produto =>
+                produto.id === produtoAtualizado.id
+                    ? produtoAtualizado
+                    : produto
+            ))
+        }
+
+        window.addEventListener("destaquesAlterados", atualizar)
+
+        return () => {
+            window.removeEventListener("destaquesAlterados", atualizar)
+        }
+    }, [])
+
     const produtosFiltrados = categoria
         ? produtos.filter(produto => produto.categoria === categoria)
         : produtos

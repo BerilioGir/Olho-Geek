@@ -27,7 +27,7 @@ export function Header() {
       <div className="flex items-center gap-5 md:contents">
         <IconesHeader conta={conta} setMenuAberto={setMenuAberto} />
 
-        <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10">
+        <button onClick={() => setMenuAberto(true)} className="justify-self-start text-white flex items-center md:col-start-1 md:row-start-1 md:mx-10 md:cursor-pointer">
           <TiThMenu size="1.8rem" />
           <p className="font-nunito hidden md:block">Menu</p>
         </button>

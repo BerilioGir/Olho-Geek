@@ -6,7 +6,8 @@
       "preco": 59.9,
       "categoria": "Camisetas",
       "imagem": "",
-      "descricao": "Camiseta amarela de algodão com estampa naruto."
+      "descricao": "Camiseta amarela de algodão com estampa naruto.",
+      "destaque": false
     },
     {
       "id": 2,
@@ -46,7 +47,8 @@
       "preco": 19.9,
       "categoria": "Acessórios",
       "imagem": "",
-      "descricao": "Chaveiro de metal com design do seu artista de KPop favorito."
+      "descricao": "Chaveiro de metal com design do seu artista de KPop favorito.",
+      "destaque": false
     },
     {
       "id": 7,
@@ -54,7 +56,8 @@
       "preco": 29.9,
       "categoria": "Posters",
       "imagem": "",
-      "descricao": "Poster A3 com arte de Star Wars."
+      "descricao": "Poster A3 com arte de Star Wars.",
+      "destaque": false
     },
     {
       "id": 8,
@@ -94,6 +97,22 @@
       "imagem": "",
       "referencia": "Dragon Ball",
       "id": 10
+    },
+    {
+      "nome": "Poster Kami Sama",
+      "preco": 25,
+      "categoria": "Posters",
+      "cores": [
+        "Vermelho",
+        "Amarelo",
+        "Marrom"
+      ],
+      "tamanhos": [],
+      "genero": "Animes",
+      "descricao": "Poster",
+      "imagem": "",
+      "referencia": "Dragon Ball",
+      "id": 11
     }
   ],
   "comments": [
